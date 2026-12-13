@@ -1,9 +1,9 @@
 import { useCart } from "@/context/CartContext";
-import { ShoppingBag, X, Plus, Minus, Trash2, ArrowRight, ShieldCheck } from "lucide-react";
+import { ShoppingBag, X, Plus, Minus, Trash2, ArrowRight, ShieldCheck, ExternalLink } from "lucide-react";
 import { Link } from "react-router-dom";
 
 export default function CartDrawer() {
-  const { items, isCartOpen, closeCart, updateQuantity, removeFromCart, subtotal, totalCount, openCheckout } = useCart();
+  const { items, isCartOpen, closeCart, updateQuantity, removeFromCart, subtotal, totalCount } = useCart();
 
   if (!isCartOpen) return null;
 
@@ -165,17 +165,17 @@ export default function CartDrawer() {
                   onClick={closeCart}
                   className="btn-secondary py-3 text-xs font-mono uppercase text-center"
                 >
-                  Continue Shopping
+                  Continue
                 </button>
-                <button
-                  onClick={() => {
-                    closeCart();
-                    openCheckout();
-                  }}
-                  className="btn-primary py-3 text-xs font-mono uppercase text-center"
+                <a
+                  href="https://deliciousfudge.com/cart"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={closeCart}
+                  className="btn-primary py-3 text-xs font-mono uppercase text-center inline-flex items-center justify-center gap-1"
                 >
-                  Checkout Now
-                </button>
+                  Checkout <ExternalLink className="w-3.5 h-3.5" />
+                </a>
               </div>
             </div>
           )}

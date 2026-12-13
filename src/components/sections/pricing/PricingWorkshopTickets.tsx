@@ -27,18 +27,18 @@ type PricingWorkshopTicketsProps = {
 };
 
 const DEFAULT_ITEMS: Ticket[] = [
-  { label: "Saturday class", name: "Burger Lab", price: "$65", period: "per person", features: ["Two hours with our chef", "Your own smash burger", "A drink on us"], cta: { text: "Book a seat", href: "#" } },
-  { label: "Weekend table", name: "Brunch Feast", price: "$48", period: "per person", features: ["Four shared courses", "Bottomless coffee", "Seats up to ten"], cta: { text: "Book a table", href: "#" }, featured: true },
-  { label: "Morning class", name: "Laminated Dough", price: "$80", period: "per person", features: ["Croissants from scratch", "Take home a dozen", "Small groups of eight"], cta: { text: "Book a seat", href: "#" } },
+  { label: "Custom 1lb Box", name: "1 lb Fudge Assortment", price: "$20", period: "1 lb box", features: ["Choice of up to 4 flavors", "Hand-packed in gift box", "Fresh copper kettle churn"], cta: { text: "Order 1 lb Box", href: "/shop" } },
+  { label: "Best Seller Bundle", name: "2 lb Gourmet Sampler", price: "$38", period: "2 lb bundle", features: ["Includes Dubai Chocolate", "Top 6 signature flavors", "Free insulated shipping eligible"], cta: { text: "Order 2 lb Sampler", href: "/shop" }, featured: true },
+  { label: "Deluxe Celebration", name: "3 lb Ultimate Gift Box", price: "$55", period: "3 lb gift box", features: ["Full custom flavor selection", "Includes Buckeyes & Turtles", "Ideal for corporate & events"], cta: { text: "Order 3 lb Box", href: "/shop" } },
 ];
 
 const ease = [0.22, 1, 0.36, 1] as const;
 
 const PricingWorkshopTickets = ({
-  label = "Workshops",
-  title = "Workshops and set menus",
-  description = "Pull up a stool, roll up your sleeves, then eat what you made.",
-  featuredTag = "/Most booked",
+  label = "Gift Boxes & Bundles",
+  title = "Handcrafted Gift Boxes & Assortments",
+  description = "Choose a custom gift box packed with our signature copper kettle fudge flavors and artisan sweets.",
+  featuredTag = "/Most Popular",
   items = DEFAULT_ITEMS,
   ariaLabel,
   className,

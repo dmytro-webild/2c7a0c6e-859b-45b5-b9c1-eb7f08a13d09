@@ -88,7 +88,7 @@ const ProductBestsellerTrack = ({
   label = "/Our bestsellers",
   title = "The corner that is always up to something in the most delicious way",
   items = DEFAULT_ITEMS,
-  button = { text: "View food menu", href: "/shop" },
+  button = { text: "Shop All Confections", href: "/shop" },
   ariaLabel,
   className,
 }: ProductBestsellerTrackProps) => {

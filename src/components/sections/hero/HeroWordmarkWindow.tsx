@@ -29,14 +29,14 @@ const STRIPES = {
 const clamp01 = (v: number) => Math.min(1, Math.max(0, v));
 
 const HeroWordmarkWindow = ({
-  title = "Crumb & Butter",
-  description = "All-day brunch and smash burgers on a Chicago corner, made from scratch every morning.",
+  title = "Fudge Factory",
+  description = "Three generations of handcrafted gourmet fudge, Dubai chocolate, and nostalgic sweets made fresh daily in copper kettles.",
   primaryButton,
   imageSrc = "https://img.b2bpic.net/free-photo/front-view-delicious-chocolate-cake-with-almonds_23-2148549972.jpg",
   imageAlt = "Front view of delicious chocolate cake with almonds",
-  leftLabel = "/Serving since 2012",
+  leftLabel = "/Family recipes since 2002",
   rightLabel = "/Scroll down",
-  marquee = ["Bun", "Based in Chicago", "Your corner for crispiness"],
+  marquee = ["Handcrafted Fudge", "Copper Kettle Fresh", "Siesta Key & Bradenton Beach"],
   introDelay = 0,
   handoff = false,
   ariaLabel,

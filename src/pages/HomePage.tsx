@@ -26,11 +26,11 @@ export default function HomePage() {
 
       <div id="hero" data-webild-section="HeroWordmarkWindow" data-webild-section-id="HeroWordmarkWindow-1" data-section="hero" data-scene>
         <HeroWordmarkWindow
-          title="Crumb & Butter"
-          description="All-day brunch and smash burgers on a Chicago corner, made from scratch every morning."
+          title="Fudge Factory"
+          description="Three generations of handcrafted gourmet fudge, Dubai chocolate, and nostalgic sweets made fresh daily in copper kettles."
           imageSrc="https://img.b2bpic.net/free-photo/vertical-shot-delicious-waffles-with-chocolate-dip-white-table_181624-35642.jpg"
           imageAlt="Vertical shot of delicious Waffles with chocolate dip on a white table"
-          leftLabel="/Serving since 2012"
+          leftLabel="/Family recipes since 2002"
           rightLabel="/Scroll down"
           marquee={[
             "Artisan fudge",

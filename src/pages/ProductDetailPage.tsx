@@ -1,15 +1,15 @@
 import { useState, useMemo } from "react";
 import { useParams, Link } from "react-router-dom";
-import { getProductBySlug, PRODUCTS, type ProductVariant } from "@/data/products";
+import { getProductBySlug, getProductExternalUrl, PRODUCTS, type ProductVariant } from "@/data/products";
 import { useCart } from "@/context/CartContext";
-import { ArrowLeft, CheckCircle2, Plus, Minus } from "lucide-react";
+import { ArrowLeft, CheckCircle2, Plus, Minus, ExternalLink } from "lucide-react";
 import Reveal from "@/components/kit/Reveal";
 
 export default function ProductDetailPage() {
   const { slug } = useParams<{ slug: string }>();
   const product = getProductBySlug(slug || "");
 
-  const { addToCart, openCheckout } = useCart();
+  const { addToCart } = useCart();
 
   // Selected Option States
   const [selectedOptions, setSelectedOptions] = useState<Record<string, string>>(() => {
@@ -62,11 +62,6 @@ export default function ProductDetailPage() {
       const match = product.variants.find((v) => v.name === value);
       if (match) setSelectedVariant(match);
     }
-  };
-
-  const handleBuyNow = () => {
-    addToCart(product, quantity, selectedOptions, selectedVariant);
-    openCheckout();
   };
 
   return (
@@ -211,12 +206,15 @@ export default function ProductDetailPage() {
                 >
                   Add To Basket
                 </button>
-                <button
-                  onClick={handleBuyNow}
-                  className="btn-primary py-3.5 text-xs text-center font-mono uppercase tracking-wider"
+                <a
+                  href={getProductExternalUrl(product)}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() => addToCart(product, quantity, selectedOptions, selectedVariant)}
+                  className="btn-primary py-3.5 text-xs text-center font-mono uppercase tracking-wider inline-flex items-center justify-center gap-1.5"
                 >
-                  Buy Now & Checkout
-                </button>
+                  Buy Now <ExternalLink className="w-3.5 h-3.5" />
+                </a>
               </div>
             </div>
 

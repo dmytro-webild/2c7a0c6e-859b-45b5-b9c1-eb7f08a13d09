@@ -23,6 +23,7 @@ export interface Product {
   allergens: string;
   inStock: boolean;
   availability: string;
+  externalUrl?: string;
   options?: ProductOption[];
   variants?: ProductVariant[];
 }
@@ -837,4 +838,47 @@ export function getProductBySlug(slug: string): Product | undefined {
 export function getProductsByCategory(category: string): Product[] {
   if (category === "All") return PRODUCTS;
   return PRODUCTS.filter(p => p.category === category);
+}
+
+export function getProductExternalUrl(product: Product): string {
+  if (product.externalUrl) return product.externalUrl;
+  const slug = product.slug;
+  const customHandles: Record<string, string> = {
+    "caramel-brownie-fudge": "chocolate-brownie-fudge",
+    "chocolate-peanut-butter-fudge": "chocolate-peanut-butter-fudge-1lb",
+    "chocolate-turtle-fudge": "chocolate-turtle-fudge-1lb",
+    "dark-sea-salt-caramel-fudge": "dark-sea-salt-caramel-fudge-1-lb",
+    "fudge-custom-slice": "fudge",
+    "maple-walnut-fudge": "maple-walnut-fudge-1lb",
+    "milk-chocolate-fudge": "milk-chocolate-fudge-1lb",
+    "milk-chocolate-sea-salt-caramel-fudge": "milk-chocolate-sea-salt-caramel-fudge-1-lb",
+    "milk-chocolate-walnut-fudge": "milk-chocolate-walnut-fudge-1lb",
+    "oreo-fudge": "oreo-fudge-1-lb",
+    "peanut-butter-fudge": "peanut-butter-fudge-1lb",
+    "peanut-butter-pie-fudge": "peanut-butter-pie-fudge-1-lb",
+    "reeses-peanut-butter-fudge": "reeses-peanut-butter-fudge-1lb",
+    "vanilla-fudge": "vanilla-fudge-1lb",
+    "vanilla-sea-salt-caramel-fudge": "vanilla-sea-salt-caramel-fudge-1-lb",
+    "vanilla-turtle-fudge": "vanilla-turtle-fudge-1lb",
+    "cashew-brittle": "cashew-brittle-1lb",
+    "peanut-brittle": "peanut-brittle-1lb",
+    "pecan-brittle": "pecan-brittle-1lb",
+  };
+  const handle = customHandles[slug] || slug;
+  return `https://deliciousfudge.com/products/${handle}`;
+}
+
+export function getCategoryExternalUrl(category: string): string {
+  switch (category) {
+    case "Fudge":
+      return "https://deliciousfudge.com/collections/fudge";
+    case "Dubai Chocolate":
+      return "https://deliciousfudge.com/collections/dubai-chocolate";
+    case "Turtles":
+      return "https://deliciousfudge.com/collections/turtles";
+    case "Homemade Chocolates":
+      return "https://deliciousfudge.com/collections/homemade-chocolates";
+    default:
+      return "https://deliciousfudge.com/collections/all";
+  }
 }

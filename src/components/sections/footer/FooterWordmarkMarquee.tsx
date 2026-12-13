@@ -40,7 +40,7 @@ const DEFAULT_COLUMNS: FooterColumn[] = [
 ];
 
 const FooterWordmarkMarquee = ({
-  wordmark = "Crumb & Butter",
+  wordmark = "Fudge Factory",
   stickerText = "come say hi",
   newsletterTitle = "Newsletter",
   emailLabel = "Email*",
@@ -54,7 +54,7 @@ const FooterWordmarkMarquee = ({
   caption = "/Your next bite is here",
   columns = DEFAULT_COLUMNS,
   copyright = "All rights reserved",
-  credit = "Made with Webild",
+  credit = "Fudge Factory",
   ariaLabel = "Footer",
   className,
 }: FooterWordmarkMarqueeProps) => {
