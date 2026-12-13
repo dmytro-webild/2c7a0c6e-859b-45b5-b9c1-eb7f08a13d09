@@ -28,7 +28,7 @@ export default function HomePage() {
           description="Slow-churned artisan fudge crafted daily with single-origin cocoa, French butter, and gold leaf."
           imageSrc="https://img.b2bpic.net/free-photo/top-view-orange-chocolate-black-speck-white-stand_140725-14058.jpg"
           imageAlt="geometric chocolate bars on marble"
-          leftLabel="/Handcrafted London"
+          leftLabel="/Siesta Key • Bradenton • Hampton"
           rightLabel="/Scroll down"
           marquee={[
             "Artisan fudge",
@@ -245,7 +245,7 @@ export default function HomePage() {
             },
             {
               name: "Luke Carter",
-              caption: "London local customer",
+              caption: "Florida local customer",
               quote: "Their dark chocolate pecan fudge is worth every single penny and then some. Simply unmatched.",
               imageSrc: "https://img.b2bpic.net/free-photo/food-lover-taking-photo-muffin_23-2149277995.jpg",
               imageAlt: "Food lover taking photo of a muffin"
@@ -283,16 +283,18 @@ export default function HomePage() {
 
       <div id="contact-reserve-form" data-webild-section="ContactReserveForm" data-webild-section-id="ContactReserveForm-1" data-section="contact-reserve-form">
         <ContactReserveForm
-          label="Custom Orders"
-          title="Inquire for Custom Fudge"
-          description="Planning a wedding, corporate gift run, or special event? Write to us directly for bespoke batch orders."
+          label="Visit Us & Custom Orders"
+          title="Visit Our Stores or Contact Us"
+          description="Visit one of our beach-town candy shops or send an inquiry for custom wedding & event orders."
           submitText="Send Inquiry"
           successText="Thank you, we will reply within 24 hours."
           sendingText="Sending..."
           errorText="Could not send, please try again."
           details={[
-            "14 Market Place, London W1W 8DJ",
-            "Mon-Fri 09:00-17:00"
+            "📍 Siesta Key, FL: 5263 Ocean Blvd, Sarasota, FL 34242 | ",
+            "📍 Bradenton Beach, FL: 117 Bridge St, Bradenton Beach, FL 34217 | ",
+            "📍 Hampton Beach, NH: 203 Ocean Blvd, Hampton Beach, NH 03842 | ",
+            "✉️ hello@deliciousfudge.com"
           ]}
           imageAlt="Confectioner slicing handcrafted gourmet fudge"
           stickerText="Made With Care"

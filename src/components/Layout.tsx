@@ -53,38 +53,50 @@ export default function Layout() {
           caption="/Freshly churned gourmet fudge delivered to your door"
           columns={[
             {
-              title: "Visit Us",
+              title: "Locations",
               items: [
                 {
-                  label: "14 Market Place, London W1W 8DJ"
+                  label: "Siesta Key: 5263 Ocean Blvd, FL"
                 },
                 {
-                  label: "Directions",
-                  href: "#contact-reserve-form"
+                  label: "Bradenton Beach: 117 Bridge St, FL"
+                },
+                {
+                  label: "Hampton Beach: 203 Ocean Blvd, NH"
                 }
               ]
             },
             {
-              title: "Hours",
+              title: "Call Us",
               items: [
                 {
-                  label: "Mon-Fri 09:00-17:00"
+                  label: "Siesta Key: ",
+                  href: ""
                 },
                 {
-                  label: "Fresh batches poured daily"
+                  label: "Bradenton: ",
+                  href: ""
+                },
+                {
+                  label: "Hampton: ",
+                  href: ""
                 }
               ]
             },
             {
-              title: "Contact",
+              title: "Socials",
               items: [
                 {
-                  label: "+44 20 7946 0912",
-                  href: "tel:+442079460912"
+                  label: "TikTok @amifudgefactory",
+                  href: "https://tiktok.com/@amifudgefactory"
                 },
                 {
-                  label: "hello@deliciousfudge.com",
-                  href: "mailto:hello@deliciousfudge.com"
+                  label: "Instagram @siestakeyfudgefactory",
+                  href: "https://instagram.com/siestakeyfudgefactory"
+                },
+                {
+                  label: "Facebook: Siesta Key Fudge",
+                  href: "https://facebook.com"
                 }
               ]
             },
@@ -106,8 +118,12 @@ export default function Layout() {
               ]
             },
             {
-              title: "Help",
+              title: "Help & Custom",
               items: [
+                {
+                  label: "hello@deliciousfudge.com",
+                  href: "mailto:hello@deliciousfudge.com"
+                },
                 {
                   label: "Storage & FAQ",
                   href: "#faq-slash-list"

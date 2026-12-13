@@ -39,7 +39,11 @@ const ContactReserveForm = ({
   successText = "Thanks, we will confirm by email",
   sendingText = "Sending...",
   errorText = "Not sent, please try again",
-  details = ["1824 West Division St, Chicago", "Every day, 8 AM to 4 PM"],
+  details = [
+    "📍 Siesta Key, FL: 5263 Ocean Blvd, Sarasota, FL 34242 | ",
+    "📍 Bradenton Beach, FL: 117 Bridge St, Bradenton Beach, FL 34217 | ",
+    "📍 Hampton Beach, NH: 203 Ocean Blvd, Hampton Beach, NH 03842 | ",
+  ],
   imageSrc = "https://images.pexels.com/photos/1080696/pexels-photo-1080696.jpeg?auto=compress&cs=tinysrgb&w=1600",
   imageAlt = "Dining room with tall windows",
   stickerText = "say hello",
