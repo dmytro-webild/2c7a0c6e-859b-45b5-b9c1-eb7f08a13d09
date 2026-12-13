@@ -207,7 +207,7 @@ export default function ProductDetailPage() {
                   Add To Basket
                 </button>
                 <a
-                  href={getProductExternalUrl(product)}
+                  href={getProductExternalUrl(product, selectedVariant)}
                   target="_blank"
                   rel="noopener noreferrer"
                   onClick={() => addToCart(product, quantity, selectedOptions, selectedVariant)}
