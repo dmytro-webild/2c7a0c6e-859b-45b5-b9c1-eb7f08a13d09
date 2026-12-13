@@ -75,8 +75,7 @@ export default function ShopPage() {
             Handcrafted Confections & Artisan Fudge
           </h1>
           <p className="text-[length:var(--text-body)] text-muted-foreground font-sans max-w-2xl mx-auto leading-relaxed">
-            Every slab of fudge, Dubai chocolate bar, and gourmet treat is churned daily with pure farm butter, 
-            rich cocoa, and traditional copper kettles across our Siesta Key, Bradenton Beach, and Hampton Beach kitchens.
+            Browse our complete selection of handcrafted fudge, Dubai chocolate bars, brittles, and gourmet confections, packed fresh and delivered directly to your door.
           </p>
         </Reveal>
 
@@ -246,8 +245,8 @@ export default function ShopPage() {
           <div className="flex items-center gap-3">
             <ShieldCheck className="w-6 h-6 text-primary flex-shrink-0" />
             <div>
-              <p className="font-bold uppercase tracking-wider text-foreground">Grandma's 100% Quality & Freshness Guarantee</p>
-              <p className="text-muted-foreground font-sans">Every treat is churned fresh with real farm cream & French butter. Shipped insulated nationwide.</p>
+              <p className="font-bold uppercase tracking-wider text-foreground">100% Quality & Freshness Guarantee</p>
+              <p className="text-muted-foreground font-sans">Every confection is curated fresh with real farm cream & premium chocolate. Shipped insulated nationwide.</p>
             </div>
           </div>
           <a href="/#contact-reserve-form" className="btn-secondary whitespace-nowrap text-xs">

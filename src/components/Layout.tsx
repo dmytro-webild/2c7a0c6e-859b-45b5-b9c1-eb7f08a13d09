@@ -70,65 +70,49 @@ export default function Layout() {
             caption="/Freshly churned gourmet fudge delivered to your door"
             columns={[
               {
-                title: "Locations",
+                title: "Ordering & Trust",
                 items: [
                   {
-                    label: "Siesta Key: 5263 Ocean Blvd, FL"
+                    label: "Nationwide Insulated Shipping"
                   },
                   {
-                    label: "Bradenton Beach: 117 Bridge St, FL"
+                    label: "Base44 & Stripe Test Checkout"
                   },
                   {
-                    label: "Hampton Beach: 203 Ocean Blvd, NH"
+                    label: "100% Quality & Freshness Guarantee"
                   },
                   {
-                    label: "Call Us"
+                    label: "",
+                    href: ""
                   }
                 ]
               },
               {
-                title: "Explore",
+                title: "Explore Catalog",
                 items: [
+                  {
+                    label: "Full Shop Catalog",
+                    href: "/shop"
+                  },
                   {
                     label: "Signature Flavors",
                     href: "/#product"
                   },
                   {
-                    label: "The Kitchen Team",
+                    label: "Gift Boxes & Bundles",
+                    href: "/#pricing-workshop-tickets"
+                  },
+                  {
+                    label: "Our Team",
                     href: "/#team-tilt-portraits"
                   },
                   {
-                    label: "Help & Custom",
-                    href: "/#contact-reserve-form"
-                  },
-                  {
-                    label: "Storage & FAQ",
+                    label: "Freshness & FAQ",
                     href: "/#faq-slash-list"
                   },
                   {
                     label: "Custom Orders",
                     href: "/#contact-reserve-form"
-                  },
-                  {
-                    label: "Shop Catalog",
-                    href: "/shop"
-                  }
-                ]
-              },
-              {
-                title: "Socials",
-                items: [
-                  {
-                    label: "TikTok @amifudgefactory",
-                    href: "https://tiktok.com/@amifudgefactory"
-                  },
-                  {
-                    label: "Instagram @siestakeyfudgefactory",
-                    href: "https://instagram.com/siestakeyfudgefactory"
-                  },
-                  {
-                    label: "Facebook: Siesta Key Fudge",
-                    href: "https://facebook.com"
                   }
                 ]
               },
@@ -136,16 +120,16 @@ export default function Layout() {
                 title: "Customer Support",
                 items: [
                   {
-                    label: "",
-                    href: ""
+                    label: "Custom Event Orders",
+                    href: "/#contact-reserve-form"
                   },
                   {
-                    label: "Freshness & Storage FAQ",
+                    label: "Storage & Freshness FAQ",
                     href: "/#faq-slash-list"
                   },
                   {
-                    label: "Custom Wedding & Event Orders",
-                    href: "/#contact-reserve-form"
+                    label: "",
+                    href: ""
                   }
                 ]
               }

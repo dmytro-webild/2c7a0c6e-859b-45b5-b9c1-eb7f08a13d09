@@ -1,13 +1,16 @@
 import { useState, type FormEvent } from "react";
 import { useCart } from "@/context/CartContext";
+import { getBase44CartCheckoutUrl } from "@/data/products";
 import { X, CheckCircle2, Lock, ExternalLink } from "lucide-react";
 
 export default function CheckoutModal() {
   const { items, isCheckoutOpen, closeCheckout, subtotal, clearCart } = useCart();
   const [fulfillment, setFulfillment] = useState<"shipping" | "pickup">("shipping");
-  const [pickupLocation, setPickupLocation] = useState("Siesta Key – 5263 Ocean Blvd, FL");
+  const [pickupLocation, setPickupLocation] = useState("Fulfillment Hub – Sarasota Express Center, FL");
   const [isSuccess, setIsSuccess] = useState(false);
   const [orderId, setOrderId] = useState("");
+  const [stripeTxId, setStripeTxId] = useState("");
+  const [isProcessing, setIsProcessing] = useState(false);
 
   const [formData, setFormData] = useState({
     name: "",
@@ -17,7 +20,7 @@ export default function CheckoutModal() {
     city: "",
     state: "FL",
     zip: "",
-    cardNumber: "•••• •••• •••• 4242",
+    cardNumber: "4242 •••• •••• 4242",
     cardExpiry: "12/28",
     cardCvc: "123",
   });
@@ -30,12 +33,16 @@ export default function CheckoutModal() {
 
   const handleSubmit = (e: FormEvent) => {
     e.preventDefault();
+    setIsProcessing(true);
     setTimeout(() => {
-      const generatedId = "FF-" + Math.floor(100000 + Math.random() * 900000);
+      const generatedId = "FF-B44-" + Math.floor(100000 + Math.random() * 900000);
+      const generatedTx = "b44_pi_test_" + Math.random().toString(36).substring(2, 12);
       setOrderId(generatedId);
+      setStripeTxId(generatedTx);
+      setIsProcessing(false);
       setIsSuccess(true);
       clearCart();
-    }, 500);
+    }, 600);
   };
 
   const handleClose = () => {
@@ -73,12 +80,24 @@ export default function CheckoutModal() {
 
             <div className="p-5 rounded-[var(--radius-card)] bg-card border border-border text-left max-w-md mx-auto space-y-2 font-mono text-xs text-foreground">
               <div className="flex justify-between">
+                <span className="text-muted-foreground">Payment Processor:</span>
+                <span className="font-semibold text-emerald-600">Base44 / Stripe (Test Mode)</span>
+              </div>
+              <div className="flex justify-between">
+                <span className="text-muted-foreground">Stripe Account:</span>
+                <span className="font-semibold text-foreground">acct_fudgefactory</span>
+              </div>
+              <div className="flex justify-between">
+                <span className="text-muted-foreground">Stripe Payment Ref:</span>
+                <span className="font-semibold text-foreground">{stripeTxId}</span>
+              </div>
+              <div className="flex justify-between border-t border-border pt-2">
                 <span className="text-muted-foreground">Fulfillment Method:</span>
                 <span className="font-semibold uppercase">{fulfillment}</span>
               </div>
               {fulfillment === "pickup" ? (
                 <div className="flex justify-between">
-                  <span className="text-muted-foreground">Pickup Store:</span>
+                  <span className="text-muted-foreground">Pickup Location:</span>
                   <span className="font-semibold text-right">{pickupLocation}</span>
                 </div>
               ) : (
@@ -91,7 +110,7 @@ export default function CheckoutModal() {
               )}
               <div className="flex justify-between pt-2 border-t border-border font-sans font-medium">
                 <span>Total Paid:</span>
-                <span className="font-mono font-bold">${grandTotal.toFixed(2)}</span>
+                <span className="font-mono font-bold text-foreground">${grandTotal.toFixed(2)}</span>
               </div>
             </div>
 
@@ -173,16 +192,15 @@ export default function CheckoutModal() {
               {fulfillment === "pickup" && (
                 <div className="space-y-2 font-mono">
                   <label className="text-xs uppercase tracking-wider text-muted-foreground block">
-                    Select Pickup Store:
+                    Select Pickup Location:
                   </label>
                   <select
                     value={pickupLocation}
                     onChange={(e) => setPickupLocation(e.target.value)}
                     className="w-full bg-card border border-border rounded-full px-4 py-2 text-xs font-mono text-foreground focus:outline-none focus:ring-1 focus:ring-primary cursor-pointer"
                   >
-                    <option value="Siesta Key – 5263 Ocean Blvd, FL">Siesta Key – 5263 Ocean Blvd, FL</option>
-                    <option value="Bradenton Beach – 117 Bridge St, FL">Bradenton Beach – 117 Bridge St, FL</option>
-                    <option value="Hampton Beach – 203 Ocean Blvd, NH">Hampton Beach – 203 Ocean Blvd, NH</option>
+                    <option value="Fulfillment Hub – Sarasota Express Center, FL">Fulfillment Hub – Sarasota Express Center, FL</option>
+                    <option value="Fulfillment Hub – Tampa Regional Center, FL">Fulfillment Hub – Tampa Regional Center, FL</option>
                   </select>
                 </div>
               )}
@@ -264,9 +282,14 @@ export default function CheckoutModal() {
 
               {/* Payment Info */}
               <div className="space-y-4">
-                <h3 className="font-mono text-xs uppercase tracking-wider text-foreground font-semibold border-b border-border pb-2">
-                  / Payment Details (Demo Mode)
-                </h3>
+                <div className="flex items-center justify-between border-b border-border pb-2">
+                  <h3 className="font-mono text-xs uppercase tracking-wider text-foreground font-semibold">
+                    / Payment Method (Base44 Stripe Test Account)
+                  </h3>
+                  <span className="font-mono text-[10px] text-emerald-600 bg-emerald-500/10 px-2 py-0.5 rounded uppercase font-semibold">
+                    Stripe acct_fudgefactory
+                  </span>
+                </div>
                 <div className="grid grid-cols-3 gap-4">
                   <input
                     type="text"
@@ -302,13 +325,20 @@ export default function CheckoutModal() {
               </div>
 
               <div className="flex flex-col sm:flex-row gap-2 w-full sm:w-auto">
-                <a
-                  href="https://deliciousfudge.com/cart"
-                  target="_blank"
-                  rel="noopener noreferrer"
+                <button
+                  type="submit"
+                  disabled={isProcessing}
                   className="btn-primary w-full sm:w-auto px-6 py-3 font-mono text-xs uppercase text-center inline-flex items-center justify-center gap-1.5"
                 >
-                  Checkout on DeliciousFudge.com <ExternalLink className="w-3.5 h-3.5" />
+                  {isProcessing ? "Processing Stripe..." : "Pay via Stripe Test Checkout"}
+                </button>
+                <a
+                  href={getBase44CartCheckoutUrl(items)}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn-secondary w-full sm:w-auto px-6 py-3 font-mono text-xs uppercase text-center inline-flex items-center justify-center gap-1.5"
+                >
+                  Base44 Checkout <ExternalLink className="w-3.5 h-3.5" />
                 </a>
               </div>
             </div>

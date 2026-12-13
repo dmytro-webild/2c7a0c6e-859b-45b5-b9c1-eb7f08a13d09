@@ -109,7 +109,7 @@ export default function ProductDetailPage() {
 
             <div className="p-4 rounded-[var(--radius-card)] bg-card border border-border font-mono text-xs text-muted-foreground flex items-center justify-between">
               <span>/ Authentic Product Photo</span>
-              <span className="text-foreground font-semibold">Siesta Key Confectionery</span>
+              <span className="text-foreground font-semibold">Fudge Factory Catalog</span>
             </div>
           </div>
 
@@ -117,7 +117,7 @@ export default function ProductDetailPage() {
           <div className="lg:col-span-6 space-y-8">
             <div className="space-y-3">
               <p className="font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-foreground">
-                / Handcrafted Family Recipe
+                / Gourmet Confection
               </p>
               <h1 className="text-[length:var(--text-h1)] font-heading leading-[var(--heading-leading)] tracking-[var(--heading-tracking)] text-foreground">
                 {product.title}
@@ -207,7 +207,7 @@ export default function ProductDetailPage() {
                   Add To Basket
                 </button>
                 <a
-                  href={getProductExternalUrl(product, selectedVariant)}
+                  href={getProductExternalUrl(product, selectedVariant, quantity, selectedOptions)}
                   target="_blank"
                   rel="noopener noreferrer"
                   onClick={() => addToCart(product, quantity, selectedOptions, selectedVariant)}
@@ -218,7 +218,7 @@ export default function ProductDetailPage() {
               </div>
             </div>
 
-            {/* Tabbed Info (Details / Ingredients / Pickup Locations) */}
+            {/* Tabbed Info (Details / Ingredients / Shipping) */}
             <div className="space-y-4 pt-6 border-t border-border">
               <div className="flex border-b border-border gap-6">
                 <button
@@ -249,7 +249,7 @@ export default function ProductDetailPage() {
                       : "border-transparent text-muted-foreground hover:text-foreground"
                   }`}
                 >
-                  / Store Pickup
+                  / Shipping
                 </button>
               </div>
 
@@ -258,7 +258,7 @@ export default function ProductDetailPage() {
                   <div className="space-y-2">
                     <p className="font-sans text-muted-foreground">{product.description}</p>
                     <ul className="font-mono text-[11px] text-muted-foreground space-y-1 list-disc list-inside pt-2">
-                      <li>Slow churned in traditional copper kettles</li>
+                      <li>Crafted with traditional artisan methods</li>
                       <li>Packed in thermal freshness lining</li>
                       <li>Never refrigerated during storage</li>
                     </ul>

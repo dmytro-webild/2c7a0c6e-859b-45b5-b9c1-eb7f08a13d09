@@ -887,47 +887,62 @@ export function getProductsByCategory(category: string): Product[] {
   return PRODUCTS.filter(p => p.category === category);
 }
 
-export function getProductExternalUrl(product: Product, variant?: ProductVariant): string {
+export function getProductExternalUrl(
+  product: Product,
+  variant?: ProductVariant,
+  quantity = 1,
+  selectedOptions?: Record<string, string>
+): string {
   if (variant?.externalCheckoutUrl) return variant.externalCheckoutUrl;
   if (product.externalCheckoutUrl) return product.externalCheckoutUrl;
-  if (product.externalUrl) return product.externalUrl;
-  const slug = product.slug;
-  const customHandles: Record<string, string> = {
-    "caramel-brownie-fudge": "chocolate-brownie-fudge",
-    "chocolate-peanut-butter-fudge": "chocolate-peanut-butter-fudge-1lb",
-    "chocolate-turtle-fudge": "chocolate-turtle-fudge-1lb",
-    "dark-sea-salt-caramel-fudge": "dark-sea-salt-caramel-fudge-1-lb",
-    "fudge-custom-slice": "fudge",
-    "maple-walnut-fudge": "maple-walnut-fudge-1lb",
-    "milk-chocolate-fudge": "milk-chocolate-fudge-1lb",
-    "milk-chocolate-sea-salt-caramel-fudge": "milk-chocolate-sea-salt-caramel-fudge-1-lb",
-    "milk-chocolate-walnut-fudge": "milk-chocolate-walnut-fudge-1lb",
-    "oreo-fudge": "oreo-fudge-1-lb",
-    "peanut-butter-fudge": "peanut-butter-fudge-1lb",
-    "peanut-butter-pie-fudge": "peanut-butter-pie-fudge-1-lb",
-    "reeses-peanut-butter-fudge": "reeses-peanut-butter-fudge-1lb",
-    "vanilla-fudge": "vanilla-fudge-1lb",
-    "vanilla-sea-salt-caramel-fudge": "vanilla-sea-salt-caramel-fudge-1-lb",
-    "vanilla-turtle-fudge": "vanilla-turtle-fudge-1lb",
-    "cashew-brittle": "cashew-brittle-1lb",
-    "peanut-brittle": "peanut-brittle-1lb",
-    "pecan-brittle": "pecan-brittle-1lb",
-  };
-  const handle = customHandles[slug] || slug;
-  return `https://deliciousfudge.com/products/${handle}`;
+
+  const variantId = variant?.id || "";
+  const variantName = variant?.name || "";
+  const size = selectedOptions?.["Size"] || (variantName ? variantName : "");
+  const flavor = selectedOptions?.["Flavor"] || selectedOptions?.["Type"] || "";
+  const price = (variant ? variant.price : product.price).toFixed(2);
+
+  const queryParams = new URLSearchParams({
+    id: product.id,
+    slug: product.slug,
+    title: product.title,
+    price,
+    qty: String(quantity),
+    gateway: "stripe",
+    account: "stripe_fudgefactory"
+  });
+
+  if (size) queryParams.set("size", size);
+  if (flavor) queryParams.set("flavor", flavor);
+  if (variantId) queryParams.set("variant_id", variantId);
+
+  return `https://checkout.base44.com/buy/${product.slug}?${queryParams.toString()}`;
 }
 
 export function getCategoryExternalUrl(category: string): string {
-  switch (category) {
-    case "Fudge":
-      return "https://deliciousfudge.com/collections/fudge";
-    case "Dubai Chocolate":
-      return "https://deliciousfudge.com/collections/dubai-chocolate";
-    case "Turtles":
-      return "https://deliciousfudge.com/collections/turtles";
-    case "Homemade Chocolates":
-      return "https://deliciousfudge.com/collections/homemade-chocolates";
-    default:
-      return "https://deliciousfudge.com/collections/all";
-  }
+  return `/shop?category=${encodeURIComponent(category)}`;
+}
+
+export function getBase44CartCheckoutUrl(items: Array<{
+  product: Product;
+  quantity: number;
+  selectedVariant?: ProductVariant;
+  selectedOptions?: Record<string, string>;
+  unitPrice: number;
+}>): string {
+  const checkoutItems = items.map((item) => ({
+    id: item.product.id,
+    title: item.product.title,
+    slug: item.product.slug,
+    category: item.product.category,
+    variantId: item.selectedVariant?.id || "",
+    variantName: item.selectedVariant?.name || "",
+    options: item.selectedOptions || {},
+    quantity: item.quantity,
+    unitPrice: Number(item.unitPrice.toFixed(2)),
+    totalPrice: Number((item.unitPrice * item.quantity).toFixed(2)),
+  }));
+
+  const payload = encodeURIComponent(JSON.stringify(checkoutItems));
+  return `https://checkout.base44.com/cart/checkout?gateway=stripe&account=stripe_fudgefactory&items=${payload}`;
 }

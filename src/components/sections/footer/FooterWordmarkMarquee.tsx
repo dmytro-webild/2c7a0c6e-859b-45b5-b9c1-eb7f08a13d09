@@ -33,10 +33,9 @@ type FooterWordmarkMarqueeProps = {
 };
 
 const DEFAULT_COLUMNS: FooterColumn[] = [
-  { title: "Locations", items: [{ label: "Siesta Key, FL: 5263 Ocean Blvd" }, { label: "Bradenton Beach, FL: 117 Bridge St" }, { label: "Hampton Beach, NH: 203 Ocean Blvd" }] },
-  { title: "Call Us", items: [{ label: "Siesta Key: ", href: "" }, { label: "Bradenton: ", href: "" }, { label: "Hampton: ", href: "" }] },
-  { title: "Contact", items: [{ label: "hello@deliciousfudge.com", href: "mailto:hello@deliciousfudge.com" }] },
-  { title: "Socials", items: [{ label: "TikTok @amifudgefactory", href: "https://tiktok.com/@amifudgefactory" }, { label: "Instagram @siestakeyfudgefactory", href: "https://instagram.com/siestakeyfudgefactory" }, { label: "Facebook", href: "https://facebook.com" }] },
+  { title: "Ordering", items: [{ label: "Nationwide Insulated Shipping" }, { label: "100% Quality & Freshness" }, { label: "Base44 & Stripe Secure Checkout" }] },
+  { title: "Support", items: [{ label: "", href: "" }, { label: "Custom Event Orders", href: "/#contact-reserve-form" }] },
+  { title: "Explore", items: [{ label: "Full Shop Catalog", href: "/shop" }, { label: "Gift Boxes & Bundles", href: "/#pricing-workshop-tickets" }] },
 ];
 
 const FooterWordmarkMarquee = ({
