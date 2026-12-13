@@ -11,7 +11,7 @@ export default function Layout() {
       <div className="relative isolate min-h-svh flex flex-col bg-background text-foreground" data-button="pill" data-card="deep" data-pattern="none">
         <header data-webild-section="Header">
           <NavbarSlashLinks
-            brand="Crumb & Butter"
+            brand="Fudge Factory"
             navItems={[
               {
                 name: "Shop Catalog",
@@ -43,8 +43,8 @@ export default function Layout() {
               }
             ]}
             primaryButton={{
-              text: "Reserve table",
-              href: "/#contact-reserve-form"
+              text: "Shop Catalog",
+              href: "/shop"
             }}
             introDelay={0.2}
           />
@@ -59,7 +59,7 @@ export default function Layout() {
 
         <footer data-webild-section="Footer" data-section="footer">
           <FooterWordmarkMarquee
-            wordmark="Crumb & Butter"
+            wordmark="Fudge Factory"
             stickerText="Handcrafted Batch"
             newsletterTitle="Receive Special Batch Releases"
             emailLabel="Email Address*"

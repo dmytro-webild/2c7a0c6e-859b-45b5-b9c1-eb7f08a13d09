@@ -31,10 +31,10 @@ const DEFAULT_ITEMS: NavItem[] = [
 ];
 
 const NavbarSlashLinks = ({
-  brand = "Crumb & Butter",
+  brand = "Fudge Factory",
   mark,
   navItems = DEFAULT_ITEMS,
-  primaryButton = { text: "Reserve table", href: "/#contact-reserve-form" },
+  primaryButton = { text: "Shop Catalog", href: "/shop" },
   menuText = "Menu",
   closeText = "Close",
   introDelay = 0,

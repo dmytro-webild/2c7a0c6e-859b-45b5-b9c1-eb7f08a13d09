@@ -1,12 +1,11 @@
 import { useState, type FormEvent } from "react";
 import { useCart } from "@/context/CartContext";
-import { X, CheckCircle2, Lock } from "lucide-react";
+import { X, CheckCircle2, Lock, ExternalLink } from "lucide-react";
 
 export default function CheckoutModal() {
   const { items, isCheckoutOpen, closeCheckout, subtotal, clearCart } = useCart();
   const [fulfillment, setFulfillment] = useState<"shipping" | "pickup">("shipping");
   const [pickupLocation, setPickupLocation] = useState("Siesta Key – 5263 Ocean Blvd, FL");
-  const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSuccess, setIsSuccess] = useState(false);
   const [orderId, setOrderId] = useState("");
 
@@ -31,15 +30,12 @@ export default function CheckoutModal() {
 
   const handleSubmit = (e: FormEvent) => {
     e.preventDefault();
-    setIsSubmitting(true);
-
     setTimeout(() => {
       const generatedId = "FF-" + Math.floor(100000 + Math.random() * 900000);
       setOrderId(generatedId);
-      setIsSubmitting(false);
       setIsSuccess(true);
       clearCart();
-    }, 1200);
+    }, 500);
   };
 
   const handleClose = () => {
@@ -305,13 +301,16 @@ export default function CheckoutModal() {
                 <div className="text-foreground font-bold text-sm">Grand Total: ${grandTotal.toFixed(2)}</div>
               </div>
 
-              <button
-                type="submit"
-                disabled={isSubmitting}
-                className="btn-primary w-full sm:w-auto px-8 py-3 font-mono text-xs uppercase text-center"
-              >
-                {isSubmitting ? "Processing Order..." : `Pay $${grandTotal.toFixed(2)}`}
-              </button>
+              <div className="flex flex-col sm:flex-row gap-2 w-full sm:w-auto">
+                <a
+                  href="https://deliciousfudge.com/cart"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn-primary w-full sm:w-auto px-6 py-3 font-mono text-xs uppercase text-center inline-flex items-center justify-center gap-1.5"
+                >
+                  Checkout on DeliciousFudge.com <ExternalLink className="w-3.5 h-3.5" />
+                </a>
+              </div>
             </div>
           </form>
         )}
