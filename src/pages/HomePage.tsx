@@ -48,52 +48,52 @@ export default function HomePage() {
           title="The corner that is always up to something in the most delicious way"
           items={[
             {
-              name: "Classic Sea Salt",
-              price: "$18.00",
+              name: "Caramel Brownie Fudge",
+              price: "$24.00",
               imageSrc: "https://img.b2bpic.net/free-photo/macadamia-chocolate-cake_1339-7255.jpg",
-              imageAlt: "Macadamia chocolate cake",
+              imageAlt: "Caramel Brownie Fudge 1 lb",
               href: "/product/caramel-brownie-fudge"
             },
             {
-              name: "70% Dark Cocoa",
-              price: "$20.00",
+              name: "Dubai Chocolate Bar",
+              price: "$17.99",
               imageSrc: "https://img.b2bpic.net/free-photo/flat-lay-delicious-cake-christmas-party_23-2148343929.jpg",
-              imageAlt: "Flat lay delicious cake for christmas party",
+              imageAlt: "Dubai Chocolate Bar",
               href: "/product/dubai-chocolate-bar"
             },
             {
-              name: "Salted Caramel",
-              price: "$19.00",
+              name: "Pecan Turtles",
+              price: "$19.80",
               imageSrc: "https://img.b2bpic.net/free-photo/delicious-jaggery-still-life-composition_23-2149161609.jpg",
-              imageAlt: "Delicious jaggery still life composition",
+              imageAlt: "Pecan Turtles",
               href: "/product/pecan-turtles"
             },
             {
-              name: "Roasted Hazelnut",
-              price: "$22.00",
+              name: "Reese's Peanut Butter Fudge",
+              price: "$24.00",
               imageSrc: "https://img.b2bpic.net/free-photo/chocolate-cake-table_140725-4039.jpg",
-              imageAlt: "chocolate cake on the table",
+              imageAlt: "Reese's Peanut Butter Fudge 1 lb",
               href: "/product/reeses-peanut-butter-fudge"
             },
             {
-              name: "Pistachio Fudge",
-              price: "$21.00",
+              name: "Caramel Popcorn",
+              price: "$14.39",
               imageSrc: "https://img.b2bpic.net/free-photo/high-angle-delicious-dessert-arrangement_23-2149637367.jpg",
-              imageAlt: "High angle delicious dessert arrangement",
+              imageAlt: "Caramel Popcorn",
               href: "/product/caramel-popcorn"
             },
             {
-              name: "Mint Dark Cocoa",
-              price: "$19.50",
+              name: "Buckeyes",
+              price: "$10.20",
               imageSrc: "https://img.b2bpic.net/free-photo/top-view-delicious-nougats-pink-background_23-2149637380.jpg",
-              imageAlt: "Top view delicious nougats on pink background",
+              imageAlt: "Buckeyes",
               href: "/product/buckeyes"
             },
             {
-              name: "Espresso Infusion",
-              price: "$20.50",
+              name: "Almond Clusters",
+              price: "$9.90",
               imageSrc: "https://img.b2bpic.net/free-photo/top-view-cookies-square-plates-cup-coffee-yellow-surface_176474-584.jpg",
-              imageAlt: "Top view cookies in square plates and cup of coffee on yellow surface",
+              imageAlt: "Almond Clusters",
               href: "/product/almond-clusters"
             }
           ]}
@@ -114,7 +114,7 @@ export default function HomePage() {
             {
               label: "Sampler Box",
               name: "Fudge Sampler Box",
-              price: "$29.00",
+              price: "$28.80",
               period: "6 piece custom box",
               features: [
                 "Choose 3 favorite flavors",
@@ -129,7 +129,7 @@ export default function HomePage() {
             {
               label: "Selection Box",
               name: "Grand Selection Box",
-              price: "$55.00",
+              price: "$66.00",
               period: "12 piece assortment",
               features: [
                 "Full seasonal fudge range",
@@ -145,7 +145,7 @@ export default function HomePage() {
             {
               label: "Dubai Special",
               name: "Dubai Pistachio Trio",
-              price: "$54.99",
+              price: "$65.96",
               period: "Viral Dubai Collection",
               features: [
                 "Standard + Labubu + Mega Bar",
