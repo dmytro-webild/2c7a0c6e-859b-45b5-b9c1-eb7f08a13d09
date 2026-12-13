@@ -22,10 +22,10 @@ type ProductBestsellerTrackProps = {
 };
 
 const DEFAULT_ITEMS: Dish[] = [
-  { name: "Classic Sea Salt", price: "$18.00", imageSrc: "https://img.b2bpic.net/free-photo/front-view-delicious-chocolate-cake-with-almonds_23-2148549972.jpg", imageAlt: "Chocolate brownies on a white plate.", href: "/shop" },
-  { name: "70% Dark Cocoa", price: "$20.00", imageSrc: "https://img.b2bpic.net/free-photo/front-view-delicious-chocolate-cake-with-almonds_23-2148549972.jpg", imageAlt: "Chocolate brownies on a white plate.", href: "/shop" },
-  { name: "Salted Caramel", price: "$19.00", imageSrc: "https://img.b2bpic.net/free-photo/front-view-delicious-chocolate-cake-with-almonds_23-2148549972.jpg", imageAlt: "Chocolate brownies on a white plate.", href: "/shop" },
-  { name: "Roasted Hazelnut", price: "$22.00", imageSrc: "https://img.b2bpic.net/free-photo/front-view-delicious-chocolate-cake-with-almonds_23-2148549972.jpg", imageAlt: "Chocolate brownies on a white plate.", href: "/shop" }
+  { name: "Classic Sea Salt", price: "$18.00", imageSrc: "https://img.b2bpic.net/free-photo/flat-lay-cake-with-mint-spoon_23-2148489105.jpg", imageAlt: "Flat lay of cake with mint and spoon", href: "/shop" },
+  { name: "70% Dark Cocoa", price: "$20.00", imageSrc: "https://img.b2bpic.net/free-photo/sweet-jaggery-dessert-arrangement_23-2149335603.jpg", imageAlt: "Sweet jaggery dessert arrangement", href: "/shop" },
+  { name: "Salted Caramel", price: "$19.00", imageSrc: "https://img.b2bpic.net/free-photo/chocolate-brownies-table_1339-6792.jpg", imageAlt: "chocolate brownies on table", href: "/shop" },
+  { name: "Roasted Hazelnut", price: "$22.00", imageSrc: "https://img.b2bpic.net/free-photo/toffee-cake-cashew_1388-38.jpg", imageAlt: "Toffee cake cashew", href: "/shop" }
 ];
 
 const DishCard = ({ item, index, trackX }: { item: Dish; index: number; trackX: MotionValue<number> }) => {
