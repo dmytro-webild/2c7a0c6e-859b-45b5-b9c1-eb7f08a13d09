@@ -202,7 +202,7 @@ export default function HomePage() {
             {
               name: "Chloe Bennett",
               role: "Finishing Specialist",
-              imageSrc: "https://img.b2bpic.net/free-photo/top-view-orange-chocolate-black-speck-white-stand_140725-14058.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/top-view-orange-chocolate-black-speck-white-stand_140725-14058.jpg?_wi=1",
               imageAlt: "female baker smiling in kitchen apron"
             }
           ]}
@@ -219,7 +219,7 @@ export default function HomePage() {
               name: "Nathan Price",
               caption: "Gourmet chocolate enthusiast",
               quote: "The texture of their salted caramel fudge is unbelievable. Absolutely divine quality in every bite.",
-              imageSrc: "https://img.b2bpic.net/free-photo/top-view-orange-chocolate-black-speck-white-stand_140725-14058.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/top-view-orange-chocolate-black-speck-white-stand_140725-14058.jpg?_wi=2",
               imageAlt: "happy man enjoying gourmet chocolate fudge"
             },
             {
