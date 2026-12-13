@@ -44,7 +44,7 @@ const ContactReserveForm = ({
     "📍 Bradenton Beach, FL: 117 Bridge St, Bradenton Beach, FL 34217 | ",
     "📍 Hampton Beach, NH: 203 Ocean Blvd, Hampton Beach, NH 03842 | ",
   ],
-  imageSrc = "https://images.pexels.com/photos/1080696/pexels-photo-1080696.jpeg?auto=compress&cs=tinysrgb&w=1600",
+  imageSrc = "photo://cozy beachfront candy store and fudge shop",
   imageAlt = "Dining room with tall windows",
   stickerText = "say hello",
   ariaLabel,

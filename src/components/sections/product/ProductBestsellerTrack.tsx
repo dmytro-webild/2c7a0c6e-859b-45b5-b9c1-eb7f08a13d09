@@ -20,15 +20,11 @@ type ProductBestsellerTrackProps = {
   className?: string;
 };
 
-const px = (id: number) => `https://images.pexels.com/photos/${id}/pexels-photo-${id}.jpeg?auto=compress&cs=tinysrgb&w=1200`;
-
 const DEFAULT_ITEMS: Dish[] = [
-  { name: "Double smash", price: "$16", imageSrc: px(1639557) },
-  { name: "Grain bowl", price: "$14", imageSrc: px(1640777) },
-  { name: "Honey stack", price: "$12", imageSrc: px(357573) },
-  { name: "Burger and fries", price: "$18", imageSrc: px(3219547) },
-  { name: "Green bowl", price: "$13", imageSrc: px(1410235) },
-  { name: "Loaded fries", price: "$8", imageSrc: px(1893555) },
+  { name: "Classic Sea Salt", price: "$29", imageSrc: "photo://classic chocolate fudge with sea salt flakes", imageAlt: "Classic sea salt chocolate fudge" },
+  { name: "70% Dark Cocoa", price: "$29", imageSrc: "photo://dark chocolate fudge block", imageAlt: "70% dark cocoa fudge" },
+  { name: "Salted Caramel", price: "$29", imageSrc: "photo://salted caramel chocolate fudge", imageAlt: "Salted caramel fudge" },
+  { name: "Roasted Hazelnut", price: "$29", imageSrc: "photo://chocolate hazelnut fudge with nuts", imageAlt: "Roasted hazelnut fudge" },
 ];
 
 const DishCard = ({ item, index, trackX }: { item: Dish; index: number; trackX: MotionValue<number> }) => {

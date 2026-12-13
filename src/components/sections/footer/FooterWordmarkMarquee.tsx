@@ -49,7 +49,7 @@ const FooterWordmarkMarquee = ({
   successText = "You are on the list",
   sendingText = "Sending...",
   errorText = "Not sent, please try again",
-  imageSrc = "https://images.pexels.com/photos/1410235/pexels-photo-1410235.jpeg?auto=compress&cs=tinysrgb&w=1200",
+  imageSrc = "photo://gourmet chocolate fudge gift box assortment",
   imageAlt = "Green bowl with soft eggs",
   caption = "/Your next bite is here",
   columns = DEFAULT_COLUMNS,

@@ -32,7 +32,7 @@ const HeroWordmarkWindow = ({
   title = "Crumb & Butter",
   description = "All-day brunch and smash burgers on a Chicago corner, made from scratch every morning.",
   primaryButton,
-  imageSrc = "https://images.pexels.com/photos/1639557/pexels-photo-1639557.jpeg?auto=compress&cs=tinysrgb&w=1600",
+  imageSrc = "photo://artisan gourmet chocolate fudge block with sea salt on marble table",
   imageAlt = "",
   leftLabel = "/Serving since 2012",
   rightLabel = "/Scroll down",

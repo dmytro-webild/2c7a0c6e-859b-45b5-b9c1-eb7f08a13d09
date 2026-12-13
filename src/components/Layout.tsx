@@ -48,7 +48,7 @@ export default function Layout() {
           emailLabel="Email Address*"
           emailPlaceholder="hello@deliciousfudge.com"
           submitText="Subscribe"
-          imageSrc="https://img.b2bpic.net/free-photo/top-view-box-sweet-baked-with-rowan-spruce-leaves-table_176474-3297.jpg"
+          imageSrc="photo://gourmet chocolate fudge gift box assortment"
           imageAlt="Box of handcrafted gourmet fudge pieces"
           caption="/Freshly churned gourmet fudge delivered to your door"
           columns={[
