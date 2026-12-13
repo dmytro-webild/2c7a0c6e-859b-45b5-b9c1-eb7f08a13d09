@@ -12,11 +12,11 @@ export default function HomePage() {
     <>
       <LoaderPanelFlick
         images={[
-          "photo://handcrafted chocolate fudge blocks on wooden table",
-          "photo://gourmet peanut butter fudge slices",
-          "photo://artisanal chocolate fudge with sea salt",
-          "photo://cozy candy shop interior with fudge display",
-          "photo://freshly poured chocolate fudge batch"
+          "https://img.b2bpic.net/free-photo/high-angle-delicious-sweets-arrangement_23-2149192038.jpg",
+          "https://img.b2bpic.net/free-photo/delicious-caramel-peanut-cake-with-peanuts-caramel-candies-top-view_114579-9704.jpg",
+          "https://img.b2bpic.net/free-photo/sugar-sprinkle-chocolate-waffle-board-blue-table_114579-90296.jpg",
+          "https://img.b2bpic.net/free-photo/chocolate-truffle-cocoa-powder_23-2148173355.jpg",
+          "https://img.b2bpic.net/free-photo/top-view-delicious-sweet-bread-concept_23-2148695037.jpg"
         ]}
         label="/Tempering rich chocolate"
         caption="/Slowly poured & set"
@@ -26,8 +26,8 @@ export default function HomePage() {
         <HeroWordmarkWindow
           title="Delicious Fudge"
           description="Slow-churned artisan fudge crafted daily with single-origin cocoa, French butter, and gold leaf."
-          imageSrc="photo://artisan gourmet chocolate fudge block with sea salt on marble table"
-          imageAlt="Gourmet chocolate fudge block with sea salt flakes"
+          imageSrc="https://img.b2bpic.net/free-photo/chocolate-coated-waffle-plate-blue-table_114579-90365.jpg"
+          imageAlt="Chocolate coated waffle on a plate , on the blue table."
           leftLabel="/Siesta Key • Bradenton • Hampton"
           rightLabel="/Scroll down"
           marquee={[
@@ -48,44 +48,44 @@ export default function HomePage() {
             {
               name: "Classic Sea Salt",
               price: "$29",
-              imageSrc: "photo://classic chocolate fudge with sea salt flakes",
-              imageAlt: "Classic sea salt chocolate fudge block"
+              imageSrc: "https://img.b2bpic.net/free-photo/christmas-brownie-black-background_123827-34963.jpg",
+              imageAlt: "Christmas brownie on black background"
             },
             {
               name: "70% Dark Cocoa",
               price: "$29",
-              imageSrc: "photo://dark chocolate fudge block",
-              imageAlt: "70% dark cocoa gourmet fudge"
+              imageSrc: "https://img.b2bpic.net/free-photo/sweet-jaggery-dessert-arrangement_23-2149335554.jpg",
+              imageAlt: "Sweet jaggery dessert arrangement"
             },
             {
               name: "Salted Caramel",
               price: "$29",
-              imageSrc: "photo://salted caramel chocolate fudge",
-              imageAlt: "Salted caramel fudge piece"
+              imageSrc: "https://img.b2bpic.net/free-photo/chocolate-brownies-cake_74190-7705.jpg",
+              imageAlt: "Chocolate brownies cake"
             },
             {
               name: "Roasted Hazelnut",
               price: "$29",
-              imageSrc: "photo://chocolate hazelnut fudge with nuts",
-              imageAlt: "Roasted hazelnut chocolate fudge"
+              imageSrc: "https://img.b2bpic.net/free-photo/delicious-nougats-arrangement_23-2149617431.jpg",
+              imageAlt: "Delicious nougats arrangement"
             },
             {
               name: "Pistachio Fudge",
               price: "$29",
-              imageSrc: "photo://pistachio chocolate fudge slice",
-              imageAlt: "Pistachio chocolate fudge"
+              imageSrc: "https://img.b2bpic.net/free-photo/delicious-nougats-pistachio-high-angle_23-2149646326.jpg",
+              imageAlt: "Delicious nougats and pistachio high angle"
             },
             {
               name: "Mint Dark Cocoa",
               price: "$29",
-              imageSrc: "photo://mint chocolate fudge slice",
-              imageAlt: "Mint dark cocoa fudge"
+              imageSrc: "https://img.b2bpic.net/free-photo/green-plate-full-chocolate-waffles_114579-82490.jpg",
+              imageAlt: "A green plate full of chocolate waffles ."
             },
             {
               name: "Espresso Infusion",
               price: "$29",
-              imageSrc: "photo://espresso coffee chocolate fudge",
-              imageAlt: "Espresso infused chocolate fudge"
+              imageSrc: "https://img.b2bpic.net/free-photo/top-view-delicious-alfajores-cookies_23-2148751729.jpg",
+              imageAlt: "Top view of delicious alfajores cookies"
             }
           ]}
           button={{
@@ -160,50 +160,50 @@ export default function HomePage() {
             {
               name: "Hannah Turner",
               role: "Founder & Master Baker",
-              imageSrc: "photo://female confectioner chef making chocolate fudge",
-              imageAlt: "Hannah Turner master baker making chocolate fudge"
+              imageSrc: "https://img.b2bpic.net/free-photo/woman-holding-tray-with-dessert-medium-shot_23-2148972006.jpg",
+              imageAlt: "Woman holding tray with dessert medium shot"
             },
             {
               name: "Luke Carter",
               role: "Head of Sourcing",
-              imageSrc: "photo://smiling male chef confectioner in kitchen",
-              imageAlt: "Luke Carter head of sourcing"
+              imageSrc: "https://img.b2bpic.net/free-photo/portrait-happy-male-chef-dressed-uniform_171337-5356.jpg",
+              imageAlt: "Portrait of a happy male chef dressed in uniform"
             },
             {
               name: "Jessica Hughes",
               role: "Recipe Developer",
-              imageSrc: "photo://female pastry chef decorating chocolate desserts",
-              imageAlt: "Jessica Hughes recipe developer"
+              imageSrc: "https://img.b2bpic.net/free-photo/woman-preparing-dessert-close-up_23-2148972043.jpg",
+              imageAlt: "Woman preparing dessert close up"
             },
             {
               name: "Caleb Sullivan",
               role: "Artisan Fudge Maker",
-              imageSrc: "photo://male confectioner pouring chocolate fudge",
-              imageAlt: "Caleb Sullivan artisan fudge maker"
+              imageSrc: "https://img.b2bpic.net/free-photo/hand-pouring-chocolate-topping-cake_23-2148485398.jpg",
+              imageAlt: "Hand pouring chocolate topping on cake"
             },
             {
               name: "Lauren Kelly",
               role: "Batch Quality Lead",
-              imageSrc: "photo://female baker inspecting chocolate confectionery",
-              imageAlt: "Lauren Kelly batch quality lead"
+              imageSrc: "https://img.b2bpic.net/free-photo/portrait-female-baker-holding-baking-tray-with-muffins_23-2148027992.jpg",
+              imageAlt: "Portrait of a female baker holding baking tray with muffins"
             },
             {
               name: "Nathan Price",
               role: "Packaging Specialist",
-              imageSrc: "photo://young male confectioner holding gift box",
-              imageAlt: "Nathan Price packaging specialist"
+              imageSrc: "https://img.b2bpic.net/free-photo/middle-aged-male-cook-chef-uniform-holding-heart-shape-box-put-his-hand-hip-isolated-pink-wall_141793-36560.jpg",
+              imageAlt: "middle-aged male cook in chef uniform holding heart shape box put his hand on hip on isolated pink wall"
             },
             {
               name: "Oliver Reed",
               role: "Confectionery Chef",
-              imageSrc: "photo://male pastry chef preparing chocolate",
-              imageAlt: "Oliver Reed confectionery chef"
+              imageSrc: "https://img.b2bpic.net/free-photo/man-chef-cooking-asian-chicken-cafe-kitchen_1303-32155.jpg",
+              imageAlt: "Man chef cooking asian chicken at a cafe kitchen"
             },
             {
               name: "Chloe Bennett",
               role: "Finishing Specialist",
-              imageSrc: "photo://female baker smiling in kitchen apron",
-              imageAlt: "Chloe Bennett finishing specialist"
+              imageSrc: "https://img.b2bpic.net/free-photo/top-view-orange-chocolate-black-speck-white-stand_140725-14058.jpg",
+              imageAlt: "female baker smiling in kitchen apron"
             }
           ]}
           stickerText="crafted by hand"
@@ -219,8 +219,8 @@ export default function HomePage() {
               name: "Nathan Price",
               caption: "Gourmet chocolate enthusiast",
               quote: "The texture of their salted caramel fudge is unbelievable. Absolutely divine quality in every bite.",
-              imageSrc: "photo://happy man enjoying gourmet chocolate fudge",
-              imageAlt: "Nathan Price enjoying gourmet fudge"
+              imageSrc: "https://img.b2bpic.net/free-photo/top-view-orange-chocolate-black-speck-white-stand_140725-14058.jpg",
+              imageAlt: "happy man enjoying gourmet chocolate fudge"
             },
             {
               name: "Lauren Kelly",
