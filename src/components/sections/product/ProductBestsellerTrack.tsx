@@ -6,10 +6,11 @@ import HorizontalScrollSection from "@/components/animation/HorizontalScrollSect
 import SnellenbergWordRise from "@/components/kit/SnellenbergWordRise";
 import { useImageReady, useKitMotion } from "@/components/kit/kitMotion";
 import Media from "@/components/kit/Media";
+import { Link } from "react-router-dom";
 
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
-type Dish = { name: string; price?: string; imageSrc: string; imageAlt?: string };
+type Dish = { name: string; price?: string; imageSrc: string; imageAlt?: string; href?: string };
 
 type ProductBestsellerTrackProps = {
   label?: string;
@@ -21,10 +22,10 @@ type ProductBestsellerTrackProps = {
 };
 
 const DEFAULT_ITEMS: Dish[] = [
-  { name: "Classic Sea Salt", price: "$29", imageSrc: "https://img.b2bpic.net/free-photo/high-angle-delicious-chocolate-snack-arrangement_23-2148553132.jpg", imageAlt: "High angle delicious chocolate snack arrangement" },
-  { name: "70% Dark Cocoa", price: "$29", imageSrc: "https://img.b2bpic.net/free-photo/flat-lay-creative-assortment-delicious-chocolate-products_23-2148549387.jpg", imageAlt: "Flat lay creative assortment of delicious chocolate products" },
-  { name: "Salted Caramel", price: "$29", imageSrc: "https://img.b2bpic.net/free-photo/high-angle-nougats-tray-still-life_23-2149646303.jpg", imageAlt: "High angle nougats on tray still life" },
-  { name: "Roasted Hazelnut", price: "$29", imageSrc: "https://img.b2bpic.net/free-photo/chocolate-brownies-white-plate_1150-20900.jpg", imageAlt: "Chocolate brownies on a white plate." },
+  { name: "Classic Sea Salt", price: "$18.00", imageSrc: "https://img.b2bpic.net/free-photo/front-view-delicious-chocolate-cake-with-almonds_23-2148549972.jpg", imageAlt: "Chocolate brownies on a white plate.", href: "/shop" },
+  { name: "70% Dark Cocoa", price: "$20.00", imageSrc: "https://img.b2bpic.net/free-photo/front-view-delicious-chocolate-cake-with-almonds_23-2148549972.jpg", imageAlt: "Chocolate brownies on a white plate.", href: "/shop" },
+  { name: "Salted Caramel", price: "$19.00", imageSrc: "https://img.b2bpic.net/free-photo/front-view-delicious-chocolate-cake-with-almonds_23-2148549972.jpg", imageAlt: "Chocolate brownies on a white plate.", href: "/shop" },
+  { name: "Roasted Hazelnut", price: "$22.00", imageSrc: "https://img.b2bpic.net/free-photo/front-view-delicious-chocolate-cake-with-almonds_23-2148549972.jpg", imageAlt: "Chocolate brownies on a white plate.", href: "/shop" }
 ];
 
 const DishCard = ({ item, index, trackX }: { item: Dish; index: number; trackX: MotionValue<number> }) => {
@@ -59,6 +60,8 @@ const DishCard = ({ item, index, trackX }: { item: Dish; index: number; trackX: 
   const scale = useTransform(offset, (o) => 1 - 0.06 * o * o);
   const originX = useTransform(offset, (o) => (o > 0 ? 0 : 1));
 
+  const linkHref = item.href || `/product/${item.name.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`;
+
   return (
     <motion.div
       ref={ref}
@@ -68,13 +71,15 @@ const DishCard = ({ item, index, trackX }: { item: Dish; index: number; trackX: 
       style={reduce ? undefined : { rotateY, scale, originX, transformPerspective: 1400 }}
       className="w-[min(68vw,20rem)] lg:w-[min(24vw,calc(100svh-22rem))]"
     >
-      <div className="relative aspect-square w-full overflow-hidden rounded-[var(--radius-image)] bg-muted">
-        <Media src={item.imageSrc} alt={item.imageAlt ?? item.name} loading="lazy" decoding="async" draggable={false} className="absolute inset-0 size-full object-cover" />
-      </div>
-      <div className="mt-4 flex items-baseline justify-between gap-4">
-        <p className="min-w-0 font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-foreground [overflow-wrap:anywhere] before:content-['/']">{item.name}</p>
-        {item.price && <p className="shrink-0 font-mono text-[length:var(--text-label)] text-muted-foreground">{item.price}</p>}
-      </div>
+      <Link to={linkHref} className="block group">
+        <div className="relative aspect-square w-full overflow-hidden rounded-[var(--radius-image)] bg-muted">
+          <Media src={item.imageSrc} alt={item.imageAlt ?? item.name} loading="lazy" decoding="async" draggable={false} className="absolute inset-0 size-full object-cover group-hover:scale-105 transition-transform duration-500" />
+        </div>
+        <div className="mt-4 flex items-baseline justify-between gap-4">
+          <p className="min-w-0 font-mono text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-foreground group-hover:text-primary transition-colors [overflow-wrap:anywhere] before:content-['/']">{item.name}</p>
+          {item.price && <p className="shrink-0 font-mono text-[length:var(--text-label)] text-muted-foreground">{item.price}</p>}
+        </div>
+      </Link>
     </motion.div>
   );
 };
@@ -83,7 +88,7 @@ const ProductBestsellerTrack = ({
   label = "/Our bestsellers",
   title = "The corner that is always up to something in the most delicious way",
   items = DEFAULT_ITEMS,
-  button = { text: "View food menu", href: "#menu" },
+  button = { text: "View food menu", href: "/shop" },
   ariaLabel,
   className,
 }: ProductBestsellerTrackProps) => {
@@ -123,9 +128,9 @@ const ProductBestsellerTrack = ({
       </HorizontalScrollSection>
       {button?.text && (
         <div className="mx-auto mt-[clamp(1.5rem,3vw,3rem)] flex w-[var(--container)] justify-center">
-          <a href={button.href ?? "#"} className="btn-secondary border border-foreground bg-transparent">
+          <Link to={button.href ?? "/shop"} className="btn-secondary border border-foreground bg-transparent">
             {button.text}
-          </a>
+          </Link>
         </div>
       )}
     </section>
