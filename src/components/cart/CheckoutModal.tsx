@@ -4,13 +4,13 @@ import { getBase44CartCheckoutUrl } from "@/data/products";
 import { X, CheckCircle2, Lock, ExternalLink } from "lucide-react";
 
 export default function CheckoutModal() {
-  const { items, isCheckoutOpen, closeCheckout, subtotal, clearCart } = useCart();
+  const { items, isCheckoutOpen, closeCheckout, subtotal } = useCart();
   const [fulfillment, setFulfillment] = useState<"shipping" | "pickup">("shipping");
   const [pickupLocation, setPickupLocation] = useState("Fulfillment Hub – Sarasota Express Center, FL");
   const [isSuccess, setIsSuccess] = useState(false);
-  const [orderId, setOrderId] = useState("");
-  const [stripeTxId, setStripeTxId] = useState("");
-  const [isProcessing, setIsProcessing] = useState(false);
+  const orderId = "";
+  const stripeTxId = "";
+  const isProcessing = false;
 
   const [formData, setFormData] = useState({
     name: "",
@@ -33,16 +33,8 @@ export default function CheckoutModal() {
 
   const handleSubmit = (e: FormEvent) => {
     e.preventDefault();
-    setIsProcessing(true);
-    setTimeout(() => {
-      const generatedId = "FF-B44-" + Math.floor(100000 + Math.random() * 900000);
-      const generatedTx = "b44_pi_test_" + Math.random().toString(36).substring(2, 12);
-      setOrderId(generatedId);
-      setStripeTxId(generatedTx);
-      setIsProcessing(false);
-      setIsSuccess(true);
-      clearCart();
-    }, 600);
+    const url = getBase44CartCheckoutUrl(items);
+    window.location.href = url;
   };
 
   const handleClose = () => {
