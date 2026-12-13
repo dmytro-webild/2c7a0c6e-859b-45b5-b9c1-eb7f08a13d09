@@ -33,11 +33,10 @@ type FooterWordmarkMarqueeProps = {
 };
 
 const DEFAULT_COLUMNS: FooterColumn[] = [
-  { title: "Address", items: [{ label: "1824 West Division St, Chicago" }, { label: "Directions", href: "#" }] },
-  { title: "Hours", items: [{ label: "8 AM to 4 PM" }, { label: "Every day of the week" }] },
-  { title: "Contact", items: [{ label: "+1 773 555 0192", href: "tel:+17735550192" }, { label: "hello@crumbandbutter.com", href: "mailto:hello@crumbandbutter.com" }] },
-  { title: "Socials", items: [{ label: "Instagram", href: "#" }, { label: "TikTok", href: "#" }, { label: "Facebook", href: "#" }] },
-  { title: "Pages", items: [{ label: "Menu", href: "#" }, { label: "Events", href: "#" }, { label: "Workshops", href: "#" }, { label: "Reserve a table", href: "#" }] },
+  { title: "Locations", items: [{ label: "Siesta Key, FL: 5263 Ocean Blvd" }, { label: "Bradenton Beach, FL: 117 Bridge St" }, { label: "Hampton Beach, NH: 203 Ocean Blvd" }] },
+  { title: "Call Us", items: [{ label: "Siesta Key: ", href: "" }, { label: "Bradenton: ", href: "" }, { label: "Hampton: ", href: "" }] },
+  { title: "Contact", items: [{ label: "hello@deliciousfudge.com", href: "mailto:hello@deliciousfudge.com" }] },
+  { title: "Socials", items: [{ label: "TikTok @amifudgefactory", href: "https://tiktok.com/@amifudgefactory" }, { label: "Instagram @siestakeyfudgefactory", href: "https://instagram.com/siestakeyfudgefactory" }, { label: "Facebook", href: "https://facebook.com" }] },
 ];
 
 const FooterWordmarkMarquee = ({
