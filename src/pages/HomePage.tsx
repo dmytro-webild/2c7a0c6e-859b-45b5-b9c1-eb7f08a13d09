@@ -28,8 +28,8 @@ export default function HomePage() {
         <HeroWordmarkWindow
           title="Crumb & Butter"
           description="All-day brunch and smash burgers on a Chicago corner, made from scratch every morning."
-          imageSrc="https://img.b2bpic.net/free-photo/front-view-delicious-chocolate-cake-with-almonds_23-2148549972.jpg"
-          imageAlt="Chocolate coated waffle on a plate , on the blue table."
+          imageSrc="https://img.b2bpic.net/free-photo/vertical-shot-delicious-waffles-with-chocolate-dip-white-table_181624-35642.jpg"
+          imageAlt="Vertical shot of delicious Waffles with chocolate dip on a white table"
           leftLabel="/Serving since 2012"
           rightLabel="/Scroll down"
           marquee={[
@@ -50,50 +50,50 @@ export default function HomePage() {
             {
               name: "Classic Sea Salt",
               price: "$18.00",
-              imageSrc: "https://img.b2bpic.net/free-photo/front-view-delicious-chocolate-cake-with-almonds_23-2148549972.jpg",
-              imageAlt: "Chocolate brownies on a white plate.",
+              imageSrc: "https://img.b2bpic.net/free-photo/macadamia-chocolate-cake_1339-7255.jpg",
+              imageAlt: "Macadamia chocolate cake",
               href: "/product/caramel-brownie-fudge"
             },
             {
               name: "70% Dark Cocoa",
               price: "$20.00",
-              imageSrc: "https://deliciousfudge.com/cdn/shop/files/F9293627-364F-4C7A-8986-F900F37D2BD9.jpg?v=1765039312&width=800",
-              imageAlt: "Christmas brownie on black background",
+              imageSrc: "https://img.b2bpic.net/free-photo/flat-lay-delicious-cake-christmas-party_23-2148343929.jpg",
+              imageAlt: "Flat lay delicious cake for christmas party",
               href: "/product/dubai-chocolate-bar"
             },
             {
               name: "Salted Caramel",
               price: "$19.00",
-              imageSrc: "https://deliciousfudge.com/cdn/shop/files/DBC36F05-F86B-4FCC-A7E9-C8EA74990B0F.jpg?v=1765042714&width=800",
-              imageAlt: "Sweet jaggery dessert arrangement",
+              imageSrc: "https://img.b2bpic.net/free-photo/delicious-jaggery-still-life-composition_23-2149161609.jpg",
+              imageAlt: "Delicious jaggery still life composition",
               href: "/product/pecan-turtles"
             },
             {
               name: "Roasted Hazelnut",
               price: "$22.00",
-              imageSrc: "https://deliciousfudge.com/cdn/shop/files/71D37415-4F37-4075-85FF-375F70185EA6.jpg?v=1765042731&width=800",
-              imageAlt: "Chocolate brownies cake",
+              imageSrc: "https://img.b2bpic.net/free-photo/chocolate-cake-table_140725-4039.jpg",
+              imageAlt: "chocolate cake on the table",
               href: "/product/reeses-peanut-butter-fudge"
             },
             {
               name: "Pistachio Fudge",
               price: "$21.00",
-              imageSrc: "https://deliciousfudge.com/cdn/shop/files/5CDA499E-BBBB-45C9-B7C7-C7A2A0F4A8B7.jpg?v=1768497480&width=800",
-              imageAlt: "Delicious nougats arrangement",
+              imageSrc: "https://img.b2bpic.net/free-photo/high-angle-delicious-dessert-arrangement_23-2149637367.jpg",
+              imageAlt: "High angle delicious dessert arrangement",
               href: "/product/caramel-popcorn"
             },
             {
               name: "Mint Dark Cocoa",
               price: "$19.50",
-              imageSrc: "https://deliciousfudge.com/cdn/shop/files/0C91EE33-0F5F-4C3E-9526-F72BFA15B3F4.jpg?v=1765039141&width=800",
-              imageAlt: "Delicious nougats and pistachio high angle",
+              imageSrc: "https://img.b2bpic.net/free-photo/top-view-delicious-nougats-pink-background_23-2149637380.jpg",
+              imageAlt: "Top view delicious nougats on pink background",
               href: "/product/buckeyes"
             },
             {
               name: "Espresso Infusion",
               price: "$20.50",
-              imageSrc: "https://deliciousfudge.com/cdn/shop/files/cluster.heic?v=1765048227&width=800",
-              imageAlt: "Top view of delicious alfajores cookies",
+              imageSrc: "https://img.b2bpic.net/free-photo/top-view-cookies-square-plates-cup-coffee-yellow-surface_176474-584.jpg",
+              imageAlt: "Top view cookies in square plates and cup of coffee on yellow surface",
               href: "/product/almond-clusters"
             }
           ]}
@@ -211,15 +211,15 @@ export default function HomePage() {
               name: "Lauren Kelly",
               caption: "Regular online box buyer",
               quote: "I was blown away by the freshness and richness of the Dubai Chocolate Bar. The pistachio cream is out of this world!",
-              imageSrc: "photo://woman enjoying dessert at candy shop",
-              imageAlt: "Lauren Kelly with fudge gift box"
+              imageSrc: "https://img.b2bpic.net/free-photo/stylish-attractive-smiling-woman-retro-vintage-50-s-cafe-pink-color-sitting-table_285396-10506.jpg",
+              imageAlt: "Stylish attractive smiling woman in retro vintage 50s cafe of pink color sitting at table"
             },
             {
               name: "Caleb Sullivan",
               caption: "Bradenton Beach Local",
               quote: "Best fudge on Anna Maria Island! Every time we visit Bridge St we grab a pound of chocolate peanut butter.",
-              imageSrc: "photo://man enjoying gourmet treat",
-              imageAlt: "Caleb Sullivan enjoying fudge"
+              imageSrc: "https://img.b2bpic.net/free-photo/businessman-eating-lemon-tart-with-raspberry-sorbet-dessert-cafe_637285-8905.jpg",
+              imageAlt: "Businessman eating lemon tart with raspberry sorbet for dessert in a cafe"
             }
           ]}
         />
