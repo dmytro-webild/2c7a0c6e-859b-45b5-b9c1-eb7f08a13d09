@@ -21,10 +21,10 @@ type ProductBestsellerTrackProps = {
 };
 
 const DEFAULT_ITEMS: Dish[] = [
-  { name: "Classic Sea Salt", price: "$29", imageSrc: "photo://classic chocolate fudge with sea salt flakes", imageAlt: "Classic sea salt chocolate fudge" },
-  { name: "70% Dark Cocoa", price: "$29", imageSrc: "photo://dark chocolate fudge block", imageAlt: "70% dark cocoa fudge" },
-  { name: "Salted Caramel", price: "$29", imageSrc: "photo://salted caramel chocolate fudge", imageAlt: "Salted caramel fudge" },
-  { name: "Roasted Hazelnut", price: "$29", imageSrc: "photo://chocolate hazelnut fudge with nuts", imageAlt: "Roasted hazelnut fudge" },
+  { name: "Classic Sea Salt", price: "$29", imageSrc: "https://img.b2bpic.net/free-photo/high-angle-delicious-chocolate-snack-arrangement_23-2148553132.jpg", imageAlt: "High angle delicious chocolate snack arrangement" },
+  { name: "70% Dark Cocoa", price: "$29", imageSrc: "https://img.b2bpic.net/free-photo/flat-lay-creative-assortment-delicious-chocolate-products_23-2148549387.jpg", imageAlt: "Flat lay creative assortment of delicious chocolate products" },
+  { name: "Salted Caramel", price: "$29", imageSrc: "https://img.b2bpic.net/free-photo/high-angle-nougats-tray-still-life_23-2149646303.jpg", imageAlt: "High angle nougats on tray still life" },
+  { name: "Roasted Hazelnut", price: "$29", imageSrc: "https://img.b2bpic.net/free-photo/chocolate-brownies-white-plate_1150-20900.jpg", imageAlt: "Chocolate brownies on a white plate." },
 ];
 
 const DishCard = ({ item, index, trackX }: { item: Dish; index: number; trackX: MotionValue<number> }) => {
