@@ -261,8 +261,8 @@ export default function HomePage() {
           successText="Thank you, we will reply within 24 hours."
           sendingText="Sending..."
           errorText="Could not send, please try again."
-          imageSrc="photo://cozy confectionary gift box and sweets"
-          imageAlt="Fudge Factory gourmet confections"
+          imageSrc="https://img.b2bpic.net/free-photo/delicious-nougats-assortment-platter_23-2149617413.jpg"
+          imageAlt="Delicious nougats assortment on platter"
           details={[
             "📦 Express Insulated Nationwide Shipping",
             "💳 Base44 & Stripe Secure Checkout",
