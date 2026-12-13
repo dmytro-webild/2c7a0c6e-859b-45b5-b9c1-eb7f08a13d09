@@ -20,6 +20,8 @@ export default function HomePage() {
         ]}
         label="/Tempering rich chocolate"
         caption="/Slowly poured & set"
+        liftAt={3.8}
+        doneAt={5.0}
       />
 
       <div id="hero" data-webild-section="HeroWordmarkWindow" data-webild-section-id="HeroWordmarkWindow-1" data-section="hero" data-scene>
@@ -35,7 +37,7 @@ export default function HomePage() {
             "Single-origin cocoa",
             "French butter & gold"
           ]}
-          introDelay={3}
+          introDelay={3.8}
           handoff
         />
       </div>

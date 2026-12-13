@@ -31,8 +31,8 @@ const SWEEP = 0.4;
 const MAX_WAIT = 0.35;
 const OPEN = 0.45;
 const HOLD = 0.2;
-const MIN_STEP = 0.09;
-const MAX_STEP = 0.11;
+const MIN_STEP = 0.5;
+const MAX_STEP = 0.75;
 
 const measurePanels = () => {
   if (typeof window === "undefined") return { count: TARGET_PANELS, width: 9 };
@@ -48,8 +48,8 @@ const LoaderPanelFlick = ({
   label = "/Warming the grill",
   caption = "/Fresh buns daily",
   onComplete,
-  liftAt = 2.1,
-  doneAt = 3.45,
+  liftAt = 3.8,
+  doneAt = 5.0,
 }: LoaderPanelFlickProps) => {
   const reduce = useReducedMotion();
   const [visible, setVisible] = useState(true);
