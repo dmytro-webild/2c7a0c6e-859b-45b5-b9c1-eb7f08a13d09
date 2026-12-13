@@ -1,9 +1,10 @@
 import { useCart } from "@/context/CartContext";
+import { getBase44CartCheckoutUrl } from "@/data/products";
 import { ShoppingBag, X, Plus, Minus, Trash2, ArrowRight, ShieldCheck, ExternalLink } from "lucide-react";
 import { Link } from "react-router-dom";
 
 export default function CartDrawer() {
-  const { items, isCartOpen, closeCart, updateQuantity, removeFromCart, subtotal, totalCount } = useCart();
+  const { items, isCartOpen, closeCart, updateQuantity, removeFromCart, subtotal, totalCount, openCheckout } = useCart();
 
   if (!isCartOpen) return null;
 
@@ -156,25 +157,25 @@ export default function CartDrawer() {
                   <span>{subtotal >= 75 ? "FREE" : "Calculated at checkout"}</span>
                 </div>
                 <div className="flex items-center gap-1.5 text-[10px] text-emerald-600 pt-1">
-                  <ShieldCheck className="w-3.5 h-3.5" /> Direct daily churn from copper kettles
+                  <ShieldCheck className="w-3.5 h-3.5" /> Direct insulated shipping via Base44 Secure Checkout
                 </div>
               </div>
 
               <div className="grid grid-cols-2 gap-2">
                 <button
-                  onClick={closeCart}
+                  onClick={openCheckout}
                   className="btn-secondary py-3 text-xs font-mono uppercase text-center"
                 >
-                  Continue
+                  Cart Summary
                 </button>
                 <a
-                  href="https://deliciousfudge.com/cart"
+                  href={getBase44CartCheckoutUrl(items)}
                   target="_blank"
                   rel="noopener noreferrer"
                   onClick={closeCart}
                   className="btn-primary py-3 text-xs font-mono uppercase text-center inline-flex items-center justify-center gap-1"
                 >
-                  Checkout <ExternalLink className="w-3.5 h-3.5" />
+                  Base44 Checkout <ExternalLink className="w-3.5 h-3.5" />
                 </a>
               </div>
             </div>

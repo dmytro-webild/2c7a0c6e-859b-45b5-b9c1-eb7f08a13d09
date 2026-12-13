@@ -27,15 +27,15 @@ export default function HomePage() {
       <div id="hero" data-webild-section="HeroWordmarkWindow" data-webild-section-id="HeroWordmarkWindow-1" data-section="hero" data-scene>
         <HeroWordmarkWindow
           title="Fudge Factory"
-          description="Three generations of handcrafted gourmet fudge, Dubai chocolate, and nostalgic sweets made fresh daily in copper kettles."
+          description="Curated handcrafted gourmet fudge, Dubai chocolate, and artisan sweets delivered fresh to your door."
           imageSrc="https://img.b2bpic.net/free-photo/vertical-shot-delicious-waffles-with-chocolate-dip-white-table_181624-35642.jpg"
           imageAlt="Vertical shot of delicious Waffles with chocolate dip on a white table"
-          leftLabel="/Family recipes since 2002"
+          leftLabel="/Curated Gourmet Confections"
           rightLabel="/Scroll down"
           marquee={[
-            "Artisan fudge",
-            "Single-origin cocoa",
-            "French butter & gold"
+            "Handcrafted Fudge",
+            "Gourmet Confections",
+            "Specialty Sweets"
           ]}
           introDelay={3.8}
           handoff
@@ -163,63 +163,63 @@ export default function HomePage() {
 
       <div id="team-tilt-portraits" data-webild-section="TeamTiltPortraits" data-webild-section-id="TeamTiltPortraits-1" data-section="team-tilt-portraits">
         <TeamTiltPortraits
-          label="Our Story"
-          title="Three Generations of Sweet Tradition"
+          label="Our Specialists"
+          title="Curators of Gourmet Confections"
           items={[
             {
-              name: "Grandma Kaminecki",
-              role: "Original Recipe Creator",
+              name: "Confection Curation Team",
+              role: "Catalog & Quality Specialist",
               imageSrc: "https://img.b2bpic.net/free-photo/woman-holding-tray-with-dessert-medium-shot_23-2148972006.jpg",
-              imageAlt: "Grandma holding tray with dessert"
+              imageAlt: "Curator holding tray with artisan confections"
             },
             {
-              name: "Ben Kaminecki",
-              role: "Second Generation Confectioner",
+              name: "Specialty Chocolatier",
+              role: "Dubai Chocolate & Truffle Curator",
               imageSrc: "https://img.b2bpic.net/free-photo/portrait-happy-male-chef-dressed-uniform_171337-5356.jpg",
-              imageAlt: "Ben Kaminecki in chef uniform"
+              imageAlt: "Specialty chocolatier in uniform"
             },
             {
-              name: "Master Fudge Maker",
-              role: "Copper Kettle Master",
+              name: "Master Confection Curator",
+              role: "Artisan Fudge & Brittle Specialist",
               imageSrc: "https://img.b2bpic.net/free-photo/hand-pouring-chocolate-topping-cake_23-2148485398.jpg",
-              imageAlt: "Hand pouring melted chocolate"
+              imageAlt: "Hand pouring artisan melted chocolate"
             },
             {
-              name: "Siesta Key Team",
-              role: "Bradenton & Siesta Staff",
+              name: "Customer & Fulfillment Team",
+              role: "Insulated Express Shipping Lead",
               imageSrc: "https://img.b2bpic.net/free-photo/portrait-female-baker-holding-baking-tray-with-muffins_23-2148027992.jpg",
-              imageAlt: "Siesta Key candy shop team member"
+              imageAlt: "Fudge Factory fulfillment team member"
             }
           ]}
-          stickerText="crafted with love since 2002"
+          stickerText="delivered fresh to your door"
         />
       </div>
 
       <div id="testimonial" data-webild-section="TestimonialVideoCoverflow" data-webild-section-id="TestimonialVideoCoverflow-1" data-section="testimonial">
         <TestimonialVideoCoverflow
           label="Reviews"
-          title="Sweet Words from Our Guests"
+          title="Sweet Words from Our Customers"
           items={[
             {
               name: "Nathan Price",
-              caption: "Siesta Key Store Visitor",
+              caption: "Verified Online Customer",
               quote: "The texture of their dark sea salt caramel fudge is unbelievable. Absolutely divine quality in every bite.",
               imageSrc: "https://img.b2bpic.net/free-photo/top-view-orange-chocolate-black-speck-white-stand_140725-14058.jpg?_wi=2",
               imageAlt: "Happy customer enjoying gourmet fudge"
             },
             {
               name: "Lauren Kelly",
-              caption: "Regular online box buyer",
+              caption: "Regular Gift Box Buyer",
               quote: "I was blown away by the freshness and richness of the Dubai Chocolate Bar. The pistachio cream is out of this world!",
               imageSrc: "https://img.b2bpic.net/free-photo/stylish-attractive-smiling-woman-retro-vintage-50-s-cafe-pink-color-sitting-table_285396-10506.jpg",
-              imageAlt: "Stylish attractive smiling woman in retro vintage 50s cafe of pink color sitting at table"
+              imageAlt: "Stylish attractive smiling woman enjoying sweets"
             },
             {
               name: "Caleb Sullivan",
-              caption: "Bradenton Beach Local",
-              quote: "Best fudge on Anna Maria Island! Every time we visit Bridge St we grab a pound of chocolate peanut butter.",
+              caption: "Gourmet Fudge Enthusiast",
+              quote: "Best fudge ordering experience online! Arrived perfectly insulated and super fresh. A pound of chocolate peanut butter is a must.",
               imageSrc: "https://img.b2bpic.net/free-photo/businessman-eating-lemon-tart-with-raspberry-sorbet-dessert-cafe_637285-8905.jpg",
-              imageAlt: "Businessman eating lemon tart with raspberry sorbet for dessert in a cafe"
+              imageAlt: "Customer enjoying dessert"
             }
           ]}
         />
@@ -229,24 +229,24 @@ export default function HomePage() {
         <FaqSlashList
           label="Good to know"
           title="Frequently asked questions"
-          description="Everything you need to know about our handcrafted batches, storage, shipping, and store locations."
-          sticker="made fresh daily"
+          description="Everything you need to know about our catalog, storage, insulated shipping, and Base44 checkout."
+          sticker="freshly delivered"
           items={[
             {
               title: "How should I store my fudge?",
               description: "Keep your fudge at room temperature in a cool, dry place. It stays smooth and velvety without refrigeration. Do not freeze or heat."
             },
             {
-              title: "What are your store locations & phone numbers?",
-              description: "Siesta Key, FL (5263 Ocean Blvd | ), Bradenton Beach, FL (117 Bridge St | ), and Hampton Beach, NH (203 Ocean Blvd | )."
+              title: "How does online ordering & shipping work?",
+              description: "All orders are packed in insulated packaging and shipped express nationwide so your gourmet treats arrive fresh and intact."
             },
             {
               title: "Does your fudge contain allergens?",
-              description: "All fudge contains dairy (real butter & milk). Tree nuts (pecans, walnuts, almonds, cashews, pistachios), peanuts, wheat, and soy are used in our kitchen."
+              description: "All fudge contains dairy (real butter & milk). Tree nuts (pecans, walnuts, almonds, cashews, pistachios), peanuts, wheat, and soy are present in processing facilities."
             },
             {
               title: "How long does a box stay fresh?",
-              description: "Because we use real dairy and zero artificial preservatives, our fudge is best enjoyed within three weeks of delivery."
+              description: "Because our confections use real dairy and zero artificial preservatives, our fudge is best enjoyed within three weeks of delivery."
             }
           ]}
         />
@@ -254,22 +254,21 @@ export default function HomePage() {
 
       <div id="contact-reserve-form" data-webild-section="ContactReserveForm" data-webild-section-id="ContactReserveForm-1" data-section="contact-reserve-form">
         <ContactReserveForm
-          label="Visit Us & Custom Orders"
-          title="Visit Our Stores or Request Custom Orders"
-          description="Visit one of our beach-town candy shops or send an inquiry for custom wedding, event & corporate gift boxes."
+          label="Get In Touch"
+          title="Contact Us & Custom Gift Inquiries"
+          description="Send an inquiry for custom event gift boxes, corporate gifting, or catalog inquiries."
           submitText="Send Inquiry"
           successText="Thank you, we will reply within 24 hours."
           sendingText="Sending..."
           errorText="Could not send, please try again."
-          imageSrc="photo://cozy beachfront candy store and fudge shop"
-          imageAlt="Delicious Fudge candy shop location"
+          imageSrc="https://img.b2bpic.net/free-photo/delicious-nougats-assortment-platter_23-2149617413.jpg"
+          imageAlt="Delicious nougats assortment on platter"
           details={[
-            "📍 Siesta Key, FL: 5263 Ocean Blvd, Sarasota, FL ) | ",
-            "📍 Bradenton Beach, FL: 117 Bridge St, Bradenton Beach, FL ) | ",
-            "📍 Hampton Beach, NH: 203 Ocean Blvd, Hampton Beach, NH ) | ",
-            "✉️ hello@deliciousfudge.com"
+            "📦 Express Insulated Nationwide Shipping",
+            "💳 Base44 & Stripe Secure Checkout",
+            ""
           ]}
-          stickerText="Made With Care"
+          stickerText="Handcrafted Care"
           labels={{
             name: "Name",
             email: "Email",
