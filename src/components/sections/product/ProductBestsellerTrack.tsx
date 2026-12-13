@@ -20,15 +20,11 @@ type ProductBestsellerTrackProps = {
   className?: string;
 };
 
-const px = (id: number) => `https://images.pexels.com/photos/${id}/pexels-photo-${id}.jpeg?auto=compress&cs=tinysrgb&w=1200`;
-
 const DEFAULT_ITEMS: Dish[] = [
-  { name: "Double smash", price: "$16", imageSrc: px(1639557) },
-  { name: "Grain bowl", price: "$14", imageSrc: px(1640777) },
-  { name: "Honey stack", price: "$12", imageSrc: px(357573) },
-  { name: "Burger and fries", price: "$18", imageSrc: px(3219547) },
-  { name: "Green bowl", price: "$13", imageSrc: px(1410235) },
-  { name: "Loaded fries", price: "$8", imageSrc: px(1893555) },
+  { name: "Classic Sea Salt", price: "$29", imageSrc: "https://img.b2bpic.net/free-photo/high-angle-delicious-chocolate-snack-arrangement_23-2148553132.jpg", imageAlt: "High angle delicious chocolate snack arrangement" },
+  { name: "70% Dark Cocoa", price: "$29", imageSrc: "https://img.b2bpic.net/free-photo/flat-lay-creative-assortment-delicious-chocolate-products_23-2148549387.jpg", imageAlt: "Flat lay creative assortment of delicious chocolate products" },
+  { name: "Salted Caramel", price: "$29", imageSrc: "https://img.b2bpic.net/free-photo/high-angle-nougats-tray-still-life_23-2149646303.jpg", imageAlt: "High angle nougats on tray still life" },
+  { name: "Roasted Hazelnut", price: "$29", imageSrc: "https://img.b2bpic.net/free-photo/chocolate-brownies-white-plate_1150-20900.jpg", imageAlt: "Chocolate brownies on a white plate." },
 ];
 
 const DishCard = ({ item, index, trackX }: { item: Dish; index: number; trackX: MotionValue<number> }) => {

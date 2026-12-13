@@ -12,11 +12,11 @@ export default function HomePage() {
     <>
       <LoaderPanelFlick
         images={[
-          "https://img.b2bpic.net/free-photo/sweet-jaggery-dessert-arrangement_23-2149335559.jpg",
-          "https://img.b2bpic.net/free-photo/top-view-orange-chocolate-black-speck-white-stand_140725-14058.jpg",
-          "https://img.b2bpic.net/free-photo/top-view-chocolate-bars-with-nuts-berries_23-2148019505.jpg",
-          "https://img.b2bpic.net/free-photo/top-view-box-sweet-baked-with-rowan-spruce-leaves-table_176474-3297.jpg",
-          "https://img.b2bpic.net/free-photo/front-view-delicious-chocolate-concept_23-2148549985.jpg"
+          "https://img.b2bpic.net/free-photo/high-angle-delicious-sweets-arrangement_23-2149192038.jpg",
+          "https://img.b2bpic.net/free-photo/delicious-caramel-peanut-cake-with-peanuts-caramel-candies-top-view_114579-9704.jpg",
+          "https://img.b2bpic.net/free-photo/sugar-sprinkle-chocolate-waffle-board-blue-table_114579-90296.jpg",
+          "https://img.b2bpic.net/free-photo/chocolate-truffle-cocoa-powder_23-2148173355.jpg",
+          "https://img.b2bpic.net/free-photo/top-view-delicious-sweet-bread-concept_23-2148695037.jpg"
         ]}
         label="/Tempering rich chocolate"
         caption="/Slowly poured & set"
@@ -26,8 +26,8 @@ export default function HomePage() {
         <HeroWordmarkWindow
           title="Delicious Fudge"
           description="Slow-churned artisan fudge crafted daily with single-origin cocoa, French butter, and gold leaf."
-          imageSrc="https://img.b2bpic.net/free-photo/top-view-orange-chocolate-black-speck-white-stand_140725-14058.jpg"
-          imageAlt="geometric chocolate bars on marble"
+          imageSrc="https://img.b2bpic.net/free-photo/chocolate-coated-waffle-plate-blue-table_114579-90365.jpg"
+          imageAlt="Chocolate coated waffle on a plate , on the blue table."
           leftLabel="/Siesta Key • Bradenton • Hampton"
           rightLabel="/Scroll down"
           marquee={[
@@ -48,44 +48,44 @@ export default function HomePage() {
             {
               name: "Classic Sea Salt",
               price: "$29",
-              imageSrc: "https://img.b2bpic.net/free-photo/chocolate-bars-with-coffee-beans_23-2148019584.jpg",
-              imageAlt: "Chocolate bars with coffee beans"
+              imageSrc: "https://img.b2bpic.net/free-photo/christmas-brownie-black-background_123827-34963.jpg",
+              imageAlt: "Christmas brownie on black background"
             },
             {
               name: "70% Dark Cocoa",
               price: "$29",
-              imageSrc: "https://img.b2bpic.net/free-photo/rolled-up-card-paper-with-two-chocolate-bars-against-white-backdrop_23-2147906656.jpg",
-              imageAlt: "Rolled up card paper with two chocolate bars against white backdrop"
+              imageSrc: "https://img.b2bpic.net/free-photo/sweet-jaggery-dessert-arrangement_23-2149335554.jpg",
+              imageAlt: "Sweet jaggery dessert arrangement"
             },
             {
               name: "Salted Caramel",
               price: "$29",
-              imageSrc: "https://img.b2bpic.net/free-photo/top-view-delicious-chocolate-balls-cakes-with-cookies-light-white-surface_140725-90260.jpg",
-              imageAlt: "Top view of delicious chocolate balls cakes with cookies on a light white surface"
+              imageSrc: "https://img.b2bpic.net/free-photo/chocolate-brownies-cake_74190-7705.jpg",
+              imageAlt: "Chocolate brownies cake"
             },
             {
               name: "Roasted Hazelnut",
               price: "$29",
-              imageSrc: "https://img.b2bpic.net/free-photo/top-view-delicious-chocolate-arrangement-dark-background_23-2148549297.jpg",
-              imageAlt: "Top view delicious chocolate arrangement on dark background"
+              imageSrc: "https://img.b2bpic.net/free-photo/delicious-nougats-arrangement_23-2149617431.jpg",
+              imageAlt: "Delicious nougats arrangement"
             },
             {
               name: "Pistachio Fudge",
               price: "$29",
-              imageSrc: "https://img.b2bpic.net/free-photo/top-view-delicious-nougats-pistachio_23-2149646331.jpg",
-              imageAlt: "Top view delicious nougats and pistachio"
+              imageSrc: "https://img.b2bpic.net/free-photo/delicious-nougats-pistachio-high-angle_23-2149646326.jpg",
+              imageAlt: "Delicious nougats and pistachio high angle"
             },
             {
               name: "Mint Dark Cocoa",
               price: "$29",
-              imageSrc: "https://img.b2bpic.net/free-photo/high-angle-shot-sliced-delicious-nut-cakes-with-chocolate-glaze_181624-22104.jpg",
-              imageAlt: "High angle shot of sliced delicious nut cakes with chocolate glaze"
+              imageSrc: "https://img.b2bpic.net/free-photo/green-plate-full-chocolate-waffles_114579-82490.jpg",
+              imageAlt: "A green plate full of chocolate waffles ."
             },
             {
               name: "Espresso Infusion",
               price: "$29",
-              imageSrc: "https://img.b2bpic.net/free-photo/chocolate-pie-with-cinnamon-tray_23-2147957899.jpg",
-              imageAlt: "Chocolate pie with cinnamon in tray "
+              imageSrc: "https://img.b2bpic.net/free-photo/top-view-delicious-alfajores-cookies_23-2148751729.jpg",
+              imageAlt: "Top view of delicious alfajores cookies"
             }
           ]}
           button={{
@@ -160,50 +160,50 @@ export default function HomePage() {
             {
               name: "Hannah Turner",
               role: "Founder & Master Baker",
-              imageSrc: "https://img.b2bpic.net/free-photo/cheerful-girl-with-colorful-hair-black-apron-white-t-shirt-working-with-clay-happily-looking-aside-modern-pottery-studio_574295-1023.jpg",
-              imageAlt: "Cheerful girl with colorful hair in black apron and white T-shirt working with clay happily looking aside at modern pottery studio"
+              imageSrc: "https://img.b2bpic.net/free-photo/woman-holding-tray-with-dessert-medium-shot_23-2148972006.jpg",
+              imageAlt: "Woman holding tray with dessert medium shot"
             },
             {
               name: "Luke Carter",
               role: "Head of Sourcing",
-              imageSrc: "https://img.b2bpic.net/free-photo/smiling-baker-placing-baked-buns-shelf_1170-2289.jpg",
-              imageAlt: "Smiling baker placing baked buns in shelf"
+              imageSrc: "https://img.b2bpic.net/free-photo/portrait-happy-male-chef-dressed-uniform_171337-5356.jpg",
+              imageAlt: "Portrait of a happy male chef dressed in uniform"
             },
             {
               name: "Jessica Hughes",
               role: "Recipe Developer",
-              imageSrc: "https://img.b2bpic.net/free-photo/decoration-finished-dessert-concept-homemade-pastry-cooking-cakes_1157-44236.jpg",
-              imageAlt: "Decoration of the finished dessert. The concept of homemade pastry, cooking cakes."
+              imageSrc: "https://img.b2bpic.net/free-photo/woman-preparing-dessert-close-up_23-2148972043.jpg",
+              imageAlt: "Woman preparing dessert close up"
             },
             {
               name: "Caleb Sullivan",
               role: "Artisan Fudge Maker",
-              imageSrc: "https://img.b2bpic.net/free-photo/crop-woman-pouring-chocolate-sauce-into-eggs_23-2147758362.jpg",
-              imageAlt: "Crop woman pouring chocolate sauce into eggs"
+              imageSrc: "https://img.b2bpic.net/free-photo/hand-pouring-chocolate-topping-cake_23-2148485398.jpg",
+              imageAlt: "Hand pouring chocolate topping on cake"
             },
             {
               name: "Lauren Kelly",
               role: "Batch Quality Lead",
-              imageSrc: "https://img.b2bpic.net/free-photo/smiling-happily-with-friendly-offering-showing-concept_1194-406833.jpg",
-              imageAlt: "Smiling happily with friendly and offering and showing a concept"
+              imageSrc: "https://img.b2bpic.net/free-photo/portrait-female-baker-holding-baking-tray-with-muffins_23-2148027992.jpg",
+              imageAlt: "Portrait of a female baker holding baking tray with muffins"
             },
             {
               name: "Nathan Price",
               role: "Packaging Specialist",
-              imageSrc: "https://img.b2bpic.net/free-photo/smiling-young-male-cook-wearing-chef-uniform-holding-points-cake-plate-with-copy-space_141793-37986.jpg",
-              imageAlt: "Smiling young male cook wearing chef uniform holding and points cake on plate with copy space"
+              imageSrc: "https://img.b2bpic.net/free-photo/middle-aged-male-cook-chef-uniform-holding-heart-shape-box-put-his-hand-hip-isolated-pink-wall_141793-36560.jpg",
+              imageAlt: "middle-aged male cook in chef uniform holding heart shape box put his hand on hip on isolated pink wall"
             },
             {
               name: "Oliver Reed",
               role: "Confectionery Chef",
-              imageSrc: "https://img.b2bpic.net/free-photo/chef-white-clothes-prepares-chocolate-cake-lady-is-preparing-dessert-woman-bakes-cake_1157-42180.jpg",
-              imageAlt: "Chef in white clothes prepares a chocolate cake. Lady is preparing dessert. Woman bakes a cake."
+              imageSrc: "https://img.b2bpic.net/free-photo/man-chef-cooking-asian-chicken-cafe-kitchen_1303-32155.jpg",
+              imageAlt: "Man chef cooking asian chicken at a cafe kitchen"
             },
             {
               name: "Chloe Bennett",
               role: "Finishing Specialist",
-              imageSrc: "https://img.b2bpic.net/free-photo/close-up-portrait-attractive-young-girl-kneading-dough-making-bread-pizza-looks-smiling-directly-camera_176532-9153.jpg",
-              imageAlt: "Close up portrait of attractive young girl kneading dough, making bread or pizza, looks smiling directly at camera"
+              imageSrc: "https://img.b2bpic.net/free-photo/top-view-orange-chocolate-black-speck-white-stand_140725-14058.jpg",
+              imageAlt: "female baker smiling in kitchen apron"
             }
           ]}
           stickerText="crafted by hand"
@@ -219,36 +219,36 @@ export default function HomePage() {
               name: "Nathan Price",
               caption: "Gourmet chocolate enthusiast",
               quote: "The texture of their salted caramel fudge is unbelievable. Absolutely divine quality in every bite.",
-              imageSrc: "https://img.b2bpic.net/free-photo/celebration-party-holidays-concept-portrait-boyfriend-cant-resist-temptation-eat-last-piec_1258-112174.jpg",
-              imageAlt: "Celebration party and holidays concept portrait of boyfriend cant resist temptation to eat last piec"
+              imageSrc: "https://img.b2bpic.net/free-photo/top-view-orange-chocolate-black-speck-white-stand_140725-14058.jpg",
+              imageAlt: "happy man enjoying gourmet chocolate fudge"
             },
             {
               name: "Lauren Kelly",
               caption: "Regular gift box buyer",
               quote: "I was blown away by the richness and finest Belgian chocolate. The packaging makes it an ideal present.",
-              imageSrc: "https://img.b2bpic.net/free-photo/happy-traveling-woman-france-eating-croissans-with-coffee-sits-by-table-pink_273443-1941.jpg",
-              imageAlt: "Happy traveling woman in France eating croissans with coffee, sits by the table on pink."
+              imageSrc: "photo://woman enjoying dessert at cute candy shop",
+              imageAlt: "Lauren Kelly with fudge gift box"
             },
             {
               name: "Caleb Sullivan",
               caption: "Corporate gift client",
               quote: "The perfect team gift. Everyone in our office loved every slice of the signature fudge box.",
-              imageSrc: "https://img.b2bpic.net/free-photo/baker-wearing-apron-kneading-dough-kitchen-counter-standing-against-brick-wall_23-2147883578.jpg",
-              imageAlt: "Baker wearing apron kneading dough on kitchen counter standing against brick wall"
+              imageSrc: "photo://man holding gourmet food gift box",
+              imageAlt: "Caleb Sullivan holding fudge box"
             },
             {
               name: "Jessica Hughes",
               caption: "Artisan confectionery fan",
               quote: "A masterclass in handcrafted fudge making. Silky smooth texture and incredible depth of flavor.",
-              imageSrc: "https://img.b2bpic.net/free-photo/woman-holding-two-heart-shaped-biscuits_329181-6197.jpg",
-              imageAlt: "Woman holding two heart-shaped biscuits"
+              imageSrc: "photo://woman smiling with artisanal chocolate treat",
+              imageAlt: "Jessica Hughes enjoying fudge treat"
             },
             {
               name: "Luke Carter",
               caption: "Florida local customer",
               quote: "Their dark chocolate pecan fudge is worth every single penny and then some. Simply unmatched.",
-              imageSrc: "https://img.b2bpic.net/free-photo/food-lover-taking-photo-muffin_23-2149277995.jpg",
-              imageAlt: "Food lover taking photo of a muffin"
+              imageSrc: "photo://man smiling at seaside store",
+              imageAlt: "Luke Carter Florida local customer"
             }
           ]}
         />
@@ -290,13 +290,14 @@ export default function HomePage() {
           successText="Thank you, we will reply within 24 hours."
           sendingText="Sending..."
           errorText="Could not send, please try again."
+          imageSrc="photo://cozy beachfront candy store and fudge shop"
+          imageAlt="Delicious Fudge candy shop location"
           details={[
             "📍 Siesta Key, FL: 5263 Ocean Blvd, Sarasota, FL 34242 | ",
             "📍 Bradenton Beach, FL: 117 Bridge St, Bradenton Beach, FL 34217 | ",
             "📍 Hampton Beach, NH: 203 Ocean Blvd, Hampton Beach, NH 03842 | ",
             "✉️ hello@deliciousfudge.com"
           ]}
-          imageAlt="Confectioner slicing handcrafted gourmet fudge"
           stickerText="Made With Care"
           labels={{
             name: "Name",
